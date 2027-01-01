@@ -210,3 +210,12 @@ button { font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparen
 #confeti.on { display: block; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Selector de artículos de La Atalaya */
+.lista-at { display: flex; flex-direction: column; gap: .5rem; }
+.mes-at { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #9aa3c7); margin-top: .25rem; }
+.art-at { display: flex; flex-direction: column; align-items: flex-start; gap: .15rem; text-align: left; width: 100%; padding: .7rem .9rem; border-radius: 14px; border: 1px solid var(--line); background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.art-at .sem-at { font-size: .78rem; opacity: .7; }
+.art-at .tit-at { font-weight: 700; line-height: 1.25; }
+.art-at[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.art-at:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

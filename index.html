@@ -20,9 +20,18 @@
       <div class="marca" aria-hidden="true">
         <svg viewBox="0 0 64 64" width="56" height="56"><defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8E9BFF"/><stop offset="1" stop-color="#FFC857"/></linearGradient></defs><circle cx="32" cy="32" r="26" fill="none" stroke="url(#gm)" stroke-width="3" stroke-dasharray="2 7.2" stroke-linecap="round"/><text x="32" y="41" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="26" fill="url(#gm)">A</text></svg>
       </div>
-      <h1>Rosco Bíblico</h1>
+      <h1 id="titulo">Rosco Bíblico</h1>
       <p class="sub" id="infoBanco">Para jugar en familia o con amigos</p>
     </header>
+
+    <div class="ficha">
+      <div class="label" id="lbFuente">Qué querés jugar</div>
+      <div class="seg" id="fuente" role="group" aria-labelledby="lbFuente">
+        <button type="button" class="chip" data-v="biblico">Rosco bíblico</button>
+        <button type="button" class="chip" data-v="atalaya">Artículo de La Atalaya</button>
+      </div>
+      <div class="lista-at" id="listaAtalaya" hidden role="group" aria-label="Artículos de estudio por semana"></div>
+    </div>
 
     <div class="ficha">
       <div class="label" id="lbModo">Quién ve la respuesta</div>
@@ -59,7 +68,7 @@
         </div>
       </div>
 
-      <div class="ficha">
+      <div class="ficha solo-biblico">
         <div class="label" id="lbDif">Dificultad</div>
         <div class="seg" data-key="dif" role="group" aria-labelledby="lbDif">
           <button type="button" class="chip" data-v="facil">Más fáciles</button>
@@ -70,7 +79,7 @@
     </div>
 
     <div class="fila2">
-      <div class="ficha">
+      <div class="ficha solo-biblico">
         <div class="label" id="lbCat">Temas</div>
         <div class="seg" id="cats" role="group" aria-labelledby="lbCat">
           <button type="button" class="chip" data-cat="p">Personajes</button>
@@ -180,6 +189,7 @@
 <script src="preguntas/t-z.js"></script>
 <script src="preguntas/extras.js"></script>
 <script src="preguntas/tnm.js"></script>
+<script src="preguntas/atalaya.js"></script>
 <script src="juego.js"></script>
 </body>
 </html>
