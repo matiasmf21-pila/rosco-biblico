@@ -43,6 +43,7 @@ Q: [
   ['p',3,'Eliaquim','Mayordomo de Ezequías a quien Isaías anunció que pondría sobre su hombro la llave de la casa de David.']
 ],
 R: [
+  ['o',3,'Riquezas','Palabra con la que Jesús personificó el dinero y las posesiones, como un amo que compite con Dios.','Mamón, Dinero'],
       ['o',3,'Resplandeciente','Título que Isaías 14 da al rey de Babilonia, que decía en su corazón que elevaría su trono sobre las estrellas de Dios.','Lucero'],
   ['o',1,'Revelación','Último libro de la Biblia, escrito por Juan en la isla de Patmos.','Apocalipsis'],
   ['p',1,'Rut','Moabita que no quiso dejar a su suegra y terminó espigando en el campo de Boaz.','Ruth'],

@@ -66,7 +66,6 @@
     M: [
       ['p',3,'Mical','Hija de Saúl y esposa de David, que lo ayudó a escapar por una ventana.'],
       ['l',3,'Mileto','Puerto donde Pablo se despidió de los ancianos de Éfeso.'],
-      ['o',3,'Mamón','Palabra aramea que Jesús usa para las riquezas.'],
       ['o',2,'Muralla','Lo que Nehemías reconstruyó en cincuenta y dos días.']
     ],
     N: [
