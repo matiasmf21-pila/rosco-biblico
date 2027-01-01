@@ -6,13 +6,18 @@
   var MAXERR = 6;
   var cfg, jug, pool, ronda, total, turno, actual, usadas, errores, fin, acab;
 
+  JW.usarFuentes([{ id: 'a-todo', grupo: 'Temas', titulo: 'Todos los temas', items: [].concat.apply([], window.CONTENIDO.ahor.map(function (t) { return t.w; })).map(function (x) { return { cat: 'x', dif: 1, r: x[0], p: x[1], alt: '' }; }) }]
+    .concat(window.CONTENIDO.ahor.map(function (t) {
+      return { id: t.id, grupo: 'Temas', titulo: t.t, items: t.w.map(function (x) { return { cat: 'x', dif: 1, r: x[0], p: x[1], alt: '' }; }) };
+    })));
+
   function arrancar(c) {
     cfg = c;
     jug = c.jug;
     jug.forEach(function (j) { j.pts = 0; j.letras = 0; j.palabras = 0; });
-    pool = JW.shuffle(JW.palabras(JW.fuente(c.fuente).items, 4, 12));
-    total = parseInt(c.rondas, 10);
-    if (pool.length < total) return 'Este tema tiene pocas palabras sueltas (' + pool.length + '). Elegí otro o menos rondas.';
+    pool = JW.shuffle(JW.palabras(JW.fuente(c.fuente).items, 3, 12));
+    total = Math.min(parseInt(c.rondas, 10), pool.length);
+    if (pool.length < 4) return 'Este tema tiene pocas palabras.';
     ronda = 0;
     turno = 0;
     siguiente();

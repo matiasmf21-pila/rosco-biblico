@@ -6,40 +6,15 @@
 
   function mismaClave(a, b) { return JW.limpia(a) === JW.limpia(b); }
 
+  JW.usarFuentes([{ id: 't-todo', grupo: 'Temas', titulo: 'Todos los temas', items: [].concat.apply([], window.CONTENIDO.trivia.map(function (t) { return t.q; })) }]
+    .concat(window.CONTENIDO.trivia.map(function (t) { return { id: t.id, grupo: 'Temas', titulo: t.t, items: t.q }; })));
+
   function armar(c) {
-    var fu = JW.fuente(c.fuente);
-    var items = fu.items.filter(function (x) { return x.r && x.p; });
-    var n = parseInt(c.preguntas, 10);
-    if (items.length < Math.max(n, 8)) return 'Este tema tiene pocas preguntas (' + items.length + '). Elegí otro o menos preguntas.';
-    var todos = JW.fuentes()[0].items;
-    var elegidas = JW.shuffle(items).slice(0, n);
-    return elegidas.map(function (q) {
-      var mism = items.filter(function (x) { return x !== q && (q.cat === 'x' || x.cat === q.cat); });
-      if (mism.length < 6) mism = todos.filter(function (x) { return x.cat === (q.cat === 'x' ? 'p' : q.cat); });
-      var claveClue = JW.limpia(q.p);
-      var cand = mism.filter(function (x) {
-        if (mismaClave(x.r, q.r)) return false;
-        if (claveClue.indexOf(JW.limpia(x.r)) >= 0) return false;
-        var altsQ = (q.alt || '').split(',').map(function (s) { return JW.limpia(s.trim()); });
-        if (altsQ.indexOf(JW.limpia(x.r)) >= 0) return false;
-        return true;
-      });
-      // parecidas en largo y en tipo de palabra
-      var multi = q.r.indexOf(' ') >= 0;
-      cand.sort(function (a, b) {
-        var sa = Math.abs(a.r.length - q.r.length) + ((a.r.indexOf(' ') >= 0) !== multi ? 6 : 0) + Math.random() * 5;
-        var sb = Math.abs(b.r.length - q.r.length) + ((b.r.indexOf(' ') >= 0) !== multi ? 6 : 0) + Math.random() * 5;
-        return sa - sb;
-      });
-      var ops = [], vistos = {};
-      vistos[JW.limpia(q.r)] = 1;
-      for (var i = 0; i < cand.length && ops.length < 3; i++) {
-        var k = JW.limpia(cand[i].r);
-        if (vistos[k]) continue;
-        vistos[k] = 1; ops.push(cand[i].r);
-      }
-      var opciones = JW.shuffle(ops.concat([q.r]));
-      return { p: q.p, r: q.r, dif: q.dif, opciones: opciones };
+    var items = JW.fuente(c.fuente).items;
+    var n = Math.min(parseInt(c.preguntas, 10), items.length);
+    if (items.length < 4) return 'Este tema tiene pocas preguntas.';
+    return JW.shuffle(items).slice(0, n).map(function (q) {
+      return { p: q.p, r: q.o[0], dif: 1, e: q.e || '', opciones: JW.shuffle(q.o) };
     });
   }
 
@@ -69,7 +44,7 @@
     var cuadro = h('div', 'cuadro');
     var barra = h('div', 'barra');
     barra.appendChild(h('div', 'turno', 'Responde ' + eq[turno].nombre));
-    barra.appendChild(h('div', 'ronda', 'Pregunta ' + (idx + 1) + ' de ' + preguntas.length + ' · vale ' + (q.dif * 10) + ' pts'));
+    barra.appendChild(h('div', 'ronda', 'Pregunta ' + (idx + 1) + ' de ' + preguntas.length + ' · vale ' + 10 + ' pts'));
     cuadro.appendChild(barra);
     if (tiempo > 0) {
       var tb = h('div', 'tiempo-barra'); var ti = h('div', 'tiempo-relleno'); ti.id = 'tRel';
@@ -116,8 +91,8 @@
       else if (o !== null && b.dataset.v === o) b.classList.add('mal');
     });
     var m = $('msg');
-    if (ok) { e.pts += q.dif * 10; e.ok++; m.textContent = '¡Correcto! +' + (q.dif * 10) + ' para ' + e.nombre; m.className = 'msg ok'; }
-    else { e.mal++; m.textContent = (o === null ? 'Se acabó el tiempo. ' : 'No era. ') + 'La respuesta: ' + q.r; m.className = 'msg mal'; }
+    if (ok) { e.pts += 10; e.ok++; m.textContent = '¡Correcto! +10 para ' + e.nombre + (q.e ? ' (' + q.e + ')' : ''); m.className = 'msg ok'; }
+    else { e.mal++; m.textContent = (o === null ? 'Se acabó el tiempo. ' : 'No era. ') + 'La respuesta: ' + q.r + (q.e ? ' (' + q.e + ')' : ''); m.className = 'msg mal'; }
     var mc = document.querySelector('#juego .marcador'); if (mc) JW.marcador(mc, eq, turno);
     var sig = h('button', 'btn grande principal', idx + 1 >= preguntas.length ? 'Ver resultados' : 'Siguiente pregunta');
     sig.type = 'button'; sig.id = 'btnSig';

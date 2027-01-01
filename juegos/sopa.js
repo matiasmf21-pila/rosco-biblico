@@ -10,6 +10,10 @@
   };
   var ABC = 'ABCDEFGHIJLMNOPRSTUV';
 
+  JW.usarFuentes(window.CONTENIDO.sopa.map(function (t) {
+    return { id: t.id, grupo: 'Temas', titulo: t.t, items: t.w.map(function (w) { return { cat: 'x', dif: 1, r: w, p: '', alt: '' }; }) };
+  }));
+
   function generar(items, n, dif, cant) {
     for (var intento = 0; intento < 40; intento++) {
       var g = []; for (var i = 0; i < n; i++) { g.push([]); for (var j = 0; j < n; j++) g[i].push(''); }
@@ -45,9 +49,9 @@
     cfg = c; jug = c.jug;
     jug.forEach(function (j) { j.pts = 0; j.det = ''; });
     var dif = parseInt(c.dif, 10), n = [0, 10, 12, 14][dif];
-    var cant = parseInt(c.cant, 10);
-    var items = JW.palabras(JW.fuente(c.fuente).items, 4, n - 1);
-    if (items.length < 8) return 'Este tema tiene pocas palabras sueltas. Elegí otro.';
+    var items = JW.palabras(JW.fuente(c.fuente).items, 3, n - 1);
+    var cant = Math.min(parseInt(c.cant, 10), items.length);
+    if (items.length < 6) return 'Este tema tiene pocas palabras.';
     var r = generar(items, n, dif, cant);
     if (!r) return 'No se pudo armar la sopa. Probá de nuevo.';
     grid = r.g; N = n; pals = r.pals; hechas = {}; ini = null; turno = 0;
@@ -76,11 +80,11 @@
     }
     fila.appendChild(gr);
     var lado = h('div', 'sopa-lista');
-    lado.appendChild(h('h3', null, cfg.pistas === 'pistas' ? 'Pistas' : 'Palabras'));
+    lado.appendChild(h('h3', null, JW.fuente(cfg.fuente).titulo));
     var ul = h('ul');
     pals.forEach(function (p) {
       var li = h('li', hechas[p.w] ? 'hecha' : '');
-      li.textContent = cfg.pistas === 'pistas' && !hechas[p.w] ? p.p + ' (' + p.w.length + ')' : p.r.toUpperCase();
+      li.textContent = p.r.toUpperCase();
       ul.appendChild(li);
     });
     lado.appendChild(ul); fila.appendChild(lado);
@@ -139,8 +143,7 @@
     campos: [
       { tipo: 'fuente', key: 'fuente', label: 'Tema' },
       { tipo: 'seg', key: 'dif', label: 'Dificultad', def: 2, opciones: [[1, 'Fácil (10×10)'], [2, 'Media (12×12)'], [3, 'Difícil (14×14, al revés)']] },
-      { tipo: 'seg', key: 'cant', label: 'Palabras', def: 8, opciones: [[6, '6'], [8, '8'], [10, '10'], [12, '12']] },
-      { tipo: 'seg', key: 'pistas', label: 'La lista muestra', def: 'palabras', opciones: [['palabras', 'Las palabras'], ['pistas', 'Pistas (más difícil)']] },
+      { tipo: 'seg', key: 'cant', label: 'Palabras', def: 8, opciones: [[6, '6'], [8, '8'], [10, '10'], [12, '12'], [16, 'Todas']] },
       { tipo: 'jugadores', key: 'jug', label: 'Jugadores', nombre: 'Jugador', min: 1, max: 6, def: 2 }
     ],
     alIniciar: arrancar

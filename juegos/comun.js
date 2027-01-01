@@ -24,6 +24,8 @@
   JW.leer = function (k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } };
 
   /* ---------- Fuentes de palabras y pistas (banco bíblico, personajes, La Atalaya) ---------- */
+  /* Un juego puede fijar sus propias fuentes con JW.usarFuentes([...]) antes de JW.iniciar. */
+  JW.usarFuentes = function (lista) { JW._f = lista; };
   JW.fuentes = function () {
     if (JW._f) return JW._f;
     var out = [], B = window.BANCO || {}, todo = [];

@@ -4,6 +4,10 @@
   var $ = JW.$, h = JW.h;
   var cfg, W, H, cel, pal, sel, dirSel, inicio;
 
+  JW.usarFuentes(window.CONTENIDO.cruci.map(function (t) {
+    return { id: t.id, grupo: 'Temas', titulo: t.t, items: t.w.map(function (x) { return { cat: 'x', dif: 1, r: x[0], p: x[1], alt: '' }; }) };
+  }));
+
   function intentar(items, cant) {
     var lista = JW.shuffle(items).slice(0, cant * 3).sort(function (a, b) { return b.w.length - a.w.length; });
     var G = {}, puestas = [];
@@ -55,9 +59,9 @@
 
   function arrancar(c) {
     cfg = c;
-    var items = JW.palabras(JW.fuente(c.fuente).items, 4, 12);
-    var cant = parseInt(c.cant, 10);
-    if (items.length < cant + 2) return 'Este tema tiene pocas palabras para armar un crucigrama. Elegí otro o menos palabras.';
+    var items = JW.palabras(JW.fuente(c.fuente).items, 3, 12);
+    var cant = Math.min(parseInt(c.cant, 10), items.length);
+    if (items.length < 6) return 'Este tema tiene pocas palabras para armar un crucigrama.';
     var g = generar(items, cant);
     if (g.r.length < Math.min(cant, 6)) return 'No se pudo armar bien. Probá de nuevo.';
     W = g.ww; H = g.hh; cel = {}; pal = g.r; inicio = Date.now();
@@ -226,7 +230,7 @@
     id: 'crucigrama', titulo: 'Crucigrama', sub: 'Todos juntos en la misma pantalla: se arma distinto cada vez',
     campos: [
       { tipo: 'fuente', key: 'fuente', label: 'Tema' },
-      { tipo: 'seg', key: 'cant', label: 'Palabras', def: 10, opciones: [[8, '8'], [10, '10'], [14, '14'], [18, '18']] }
+      { tipo: 'seg', key: 'cant', label: 'Palabras', def: 10, opciones: [[6, '6'], [8, '8'], [10, '10'], [12, '12']] }
     ],
     alIniciar: arrancar
   });

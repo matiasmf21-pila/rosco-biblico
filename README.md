@@ -119,15 +119,22 @@ En "Qué querés jugar" la opción **Personaje** arma un rosco con preguntas sol
 | Juego | Archivo | Datos |
 |---|---|---|
 | Rosco | `rosco.html` | banco + personajes + Atalaya |
-| Trivia por equipos (2-4 equipos) | `trivia.html` | banco (los distractores salen de otras respuestas de la misma categoría) |
-| Crucigrama | `crucigrama.html` | respuestas de una palabra del banco, se genera en el momento |
-| Sopa de letras | `sopa.html` | respuestas de una palabra del banco |
-| Ahorcado | `ahorcado.html` | respuestas de una palabra del banco |
-| ¿Quién soy? | `quien.html` | `juegos/datos.js` → `quien` (23 personajes, 5 pistas) |
-| Verdadero o falso | `vf.html` | `juegos/datos.js` → `vf` (54 afirmaciones) |
-| Memoria | `memoria.html` | `juegos/datos.js` → `memoria` (7 temas de 8 parejas) |
+| Trivia por equipos (2-4 equipos) | `trivia.html` | `juegos/contenido.js` → `trivia` (71 preguntas en 8 temas, con las 4 opciones escritas a mano y la cita) |
+| Crucigrama | `crucigrama.html` | `contenido.js` → `cruci` (8 temas de 12 palabras con pista propia), se arma distinto cada vez |
+| Sopa de letras | `sopa.html` | `contenido.js` → `sopa` (10 listas temáticas: apóstoles, tribus, montes, ríos…) |
+| Ahorcado | `ahorcado.html` | `contenido.js` → `ahor` (nombres y significados, oficios, animales, plantas) |
+| ¿Quién soy? | `quien.html` | `juegos/datos.js` → `quien` (33 personajes, 5 pistas) |
+| Verdadero o falso | `vf.html` | `juegos/datos.js` → `vf` (94 afirmaciones con cita) |
+| Memoria | `memoria.html` | `juegos/datos.js` → `memoria` (10 temas de 8 parejas) |
 
 Notas:
 - Los juegos del banco usan las mismas pistas que el rosco. La trivia y el crucigrama dependen de que cada pista sea clara por sí sola; si alguna pista de una respuesta ambigua confunde, se corrige en `preguntas/`.
 - Los contenidos de `juegos/datos.js` están escritos a mano, en paráfrasis y con cita. **No se verificaron uno por uno en wol.jw.org**: repasá las pistas y las explicaciones antes de jugar.
 - Las cifras y citas de Verdadero o falso (edades, cantidades, versículos) conviene revisarlas en la TNM.
+
+## Revisión de calidad (enero 2027)
+
+- Cada juego tiene ahora **contenido propio** y ya no reutiliza las preguntas del rosco (antes trivia, crucigrama, sopa y ahorcado leían el mismo banco, y las preguntas se repetían entre juegos).
+- Se quitaron del rosco de personajes las respuestas de relleno (“Nombre”, “Valle”, “Rey”, “Voz”, “Fe”, “Lavar”…), que aceptaban varias respuestas. Está en `preguntas/limpieza.js` (se carga al final) y se pueden ajustar las listas ahí. Se sumaron entradas concretas en `preguntas/personajes6.js`.
+- Consecuencia: algunos personajes tienen ahora menos letras con 4 o más preguntas; el rosco usa solo las letras que alcanzan para el número de jugadores.
+- **Sin verificar en wol.jw.org:** todo `juegos/contenido.js` y `juegos/datos.js` se escribió desde el texto bíblico y conocimiento general, con la cita al lado para que se pueda cotejar. Conviene repasar las cifras, las grafías y las opciones incorrectas de la trivia.

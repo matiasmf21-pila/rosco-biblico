@@ -61,7 +61,7 @@
   JW.iniciar({
     id: 'quien', titulo: '¿Quién soy?', sub: 'Una lee las pistas en voz alta; gana más quien adivina con menos pistas',
     campos: [
-      { tipo: 'seg', key: 'rondas', label: 'Personajes', def: 10, opciones: [[6, '6'], [10, '10'], [15, '15'], [23, 'Todos']] },
+      { tipo: 'seg', key: 'rondas', label: 'Personajes', def: 10, opciones: [[6, '6'], [10, '10'], [15, '15'], [99, 'Todos']] },
       { tipo: 'jugadores', key: 'jug', label: 'Jugadores', nombre: 'Jugador', min: 2, max: 6, def: 3 }
     ],
     alIniciar: arrancar
