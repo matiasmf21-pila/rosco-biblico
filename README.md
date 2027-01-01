@@ -138,3 +138,8 @@ Notas:
 - Se quitaron del rosco de personajes las respuestas de relleno (“Nombre”, “Valle”, “Rey”, “Voz”, “Fe”, “Lavar”…), que aceptaban varias respuestas. Está en `preguntas/limpieza.js` (se carga al final) y se pueden ajustar las listas ahí. Se sumaron entradas concretas en `preguntas/personajes6.js`.
 - Consecuencia: algunos personajes tienen ahora menos letras con 4 o más preguntas; el rosco usa solo las letras que alcanzan para el número de jugadores.
 - **Sin verificar en wol.jw.org:** todo `juegos/contenido.js` y `juegos/datos.js` se escribió desde el texto bíblico y conocimiento general, con la cita al lado para que se pueda cotejar. Conviene repasar las cifras, las grafías y las opciones incorrectas de la trivia.
+
+## Personajes nuevos (enero 2027): Jesucristo, Los doce apóstoles, Ezequiel
+- `preguntas/personajes7.js` (se carga antes de `limpieza.js`): Jesucristo (96 preguntas), Los doce apóstoles (56) y Ezequiel (62). Pistas en paráfrasis propia, respuestas concretas (nombres, lugares, objetos, cifras), sin palabras de relleno.
+- Base: Biblia (TNM) y publicaciones de JW en wol.jw.org (Perspicacia, notas de estudio, libros bíblicos). Lo investigado vino de resúmenes de búsqueda en wol.jw.org, no de la lectura completa de cada página: **conviene revisar las pistas**.
+- Corregida la grafía "Kebar" (antes "Quebar") en el banco, la sopa de letras y ¿Quién soy?.

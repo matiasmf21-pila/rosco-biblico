@@ -213,7 +213,7 @@ window.CONTENIDO = {
     { id: 's-plg', t: 'Algunas plagas de Egipto', w: ['Sangre', 'Ranas', 'Peste', 'Úlceras', 'Granizo', 'Langostas', 'Primogénitos'] },
     { id: 's-pro', t: 'Profetas menores', w: ['Oseas', 'Joel', 'Amós', 'Abdías', 'Jonás', 'Miqueas', 'Nahúm', 'Habacuc', 'Sofonías', 'Hageo', 'Zacarías', 'Malaquías'] },
     { id: 's-mon', t: 'Montes de la Biblia', w: ['Sinaí', 'Horeb', 'Nebo', 'Carmelo', 'Sion', 'Moria', 'Ararat', 'Hermón', 'Tabor', 'Gilboa', 'Olivos', 'Ebal'] },
-    { id: 's-rio', t: 'Ríos', w: ['Jordán', 'Nilo', 'Éufrates', 'Tigris', 'Arnón', 'Jaboc', 'Quisón', 'Abana', 'Farfar', 'Ulai', 'Quebar'] },
+    { id: 's-rio', t: 'Ríos', w: ['Jordán', 'Nilo', 'Éufrates', 'Tigris', 'Arnón', 'Jaboc', 'Quisón', 'Abana', 'Farfar', 'Ulai', 'Kebar'] },
     { id: 's-pab', t: 'Ciudades de los viajes de Pablo', w: ['Antioquía', 'Iconio', 'Listra', 'Derbe', 'Filipos', 'Tesalónica', 'Berea', 'Atenas', 'Corinto', 'Éfeso', 'Troas', 'Mileto', 'Roma', 'Tarso', 'Pafos'] },
     { id: 's-fie', t: 'Reyes fieles de Judá', w: ['Asá', 'Jehosafat', 'Ezequías', 'Josías', 'Jotán', 'Uzías', 'Joás', 'Amasías'] },
     { id: 's-cua', t: 'Cualidades cristianas', w: ['Amor', 'Gozo', 'Paz', 'Paciencia', 'Bondad', 'Fe', 'Lealtad', 'Humildad', 'Perdón', 'Valor', 'Esperanza'] },

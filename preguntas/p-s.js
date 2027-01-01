@@ -34,7 +34,7 @@ Q: [
       ['p',3,'Queturá','Esposa de Abrahán después de la muerte de Sara.','Cetura'],
   ['p',3,'Quis','Padre del rey Saúl.','Cis'],
   ['o',2,'Querubín','Ser angelical que Dios puso al este del jardín del Edén, con una espada de fuego que giraba.','Querubines'],
-  ['l',3,'Quebar','Río de Babilonia junto al cual Ezequiel vio visiones de Dios.'],
+  ['l',3,'Kebar','Río de Babilonia junto al cual Ezequiel vio visiones de Dios.'],
   ['p',2,'Áquila','Judío del Ponto, fabricante de tiendas, esposo de Priscila y compañero de Pablo.'],
   ['l',3,'Quío','Isla del Egeo por donde pasó Pablo en su viaje de regreso a Jerusalén.','Quios'],
   ['l',3,'Querit','Arroyo junto al cual Elías fue alimentado por cuervos.'],
