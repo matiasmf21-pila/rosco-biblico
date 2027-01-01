@@ -1,7 +1,8 @@
 /* Rosco Bíblico, modo presencial.
    Cada jugador tiene su propio rosco y su propio reloj, que solo corre en su turno.
    Se responde en voz alta: alguien toca "Ver respuesta" y el grupo marca "Acertó" o "Falló".
-   Cada jugador juega su rosco completo; el turno pasa al siguiente cuando termina o se le acaba el tiempo. */
+   Cada jugador juega su rosco completo; el turno pasa al siguiente cuando termina o se le acaba el tiempo.
+   Extras: deshacer la última marca, sonidos opcionales, color por jugador y confeti al final. */
 (function () {
   'use strict';
 
@@ -10,6 +11,7 @@
   var N = ORDEN.length;
   var K_CFG = 'rosco-config';
   var K_VISTAS = 'rosco-vistas';
+  var PALETA = ['#7C8CFF', '#FF7A90', '#3DDC97', '#FFC857', '#4CC9F0', '#C084FC', '#FF9F5A', '#A3E635'];
   var NOMBRES_BASE = ['Jugador 1', 'Jugador 2', 'Jugador 3', 'Jugador 4', 'Jugador 5', 'Jugador 6', 'Jugador 7', 'Jugador 8'];
   var NOTA_MODO = {
     anfitrion: 'Quien sostiene la pantalla lee la pista en voz alta, ve la respuesta correcta y marca si el jugador acertó. Los jugadores no miran la pantalla.',
@@ -33,6 +35,37 @@
     return e;
   }
 
+  /* ---------- Sonidos (WebAudio, sin archivos) ---------- */
+  var audio = null;
+  var NOTAS = {
+    ok: [[660, 0], [880, 0.09]],
+    bad: [[233, 0], [175, 0.13]],
+    pasa: [[494, 0]],
+    turno: [[523, 0], [784, 0.1]],
+    tic: [[988, 0]],
+    tiempo: [[330, 0], [247, 0.16], [196, 0.32]],
+    fin: [[523, 0], [659, 0.12], [784, 0.24], [1047, 0.38]]
+  };
+  function sonido(tipo) {
+    if (!cfg.sonido) return;
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      audio = audio || new AC();
+      if (audio.state === 'suspended') audio.resume();
+      (NOTAS[tipo] || []).forEach(function (n) {
+        var o = audio.createOscillator(), gn = audio.createGain(), t = audio.currentTime + n[1];
+        o.type = (tipo === 'bad' || tipo === 'tiempo') ? 'triangle' : 'sine';
+        o.frequency.value = n[0];
+        gn.gain.setValueAtTime(0.0001, t);
+        gn.gain.exponentialRampToValueAtTime(tipo === 'tic' ? 0.08 : 0.16, t + 0.02);
+        gn.gain.exponentialRampToValueAtTime(0.0001, t + 0.24);
+        o.connect(gn); gn.connect(audio.destination);
+        o.start(t); o.stop(t + 0.27);
+      });
+    } catch (e) {}
+  }
+
   /* ---------- Ajustes ---------- */
   var cfg = leer(K_CFG, {});
   cfg.n = cfg.n || 2;
@@ -41,6 +74,7 @@
   cfg.cat = cfg.cat || { p: true, l: true, o: true };
   cfg.names = cfg.names || [];
   cfg.modo = cfg.modo || 'anfitrion';
+  cfg.sonido = (cfg.sonido === 0 || cfg.sonido === 1) ? cfg.sonido : 1;
   function esAnfitrion() { return cfg.modo === 'anfitrion'; }
 
   function mostrar(id) {
@@ -68,6 +102,7 @@
       inp.placeholder = NOMBRES_BASE[i];
       inp.value = cfg.names[i] || '';
       inp.dataset.i = i;
+      inp.style.setProperty('--c', PALETA[i % PALETA.length]);
       inp.setAttribute('aria-label', 'Nombre del jugador ' + (i + 1));
       box.appendChild(inp);
     }
@@ -180,40 +215,59 @@
     return -1;
   }
 
-  function anunciar(titulo, sub, cb, boton) {
+  /* opts: { boton2: 'texto' (botón para cancelar), jug: índice de jugador (muestra su avatar) } */
+  function anunciar(titulo, sub, cb, boton, opts) {
+    opts = opts || {};
     clearTimeout(avisoTimer);
     g.aviso = true;
     $('ovTitulo').textContent = titulo;
     $('ovSub').textContent = sub || '';
-    var b = $('ovBtn');
+    var av = $('ovAvatar');
+    av.hidden = opts.jug === undefined;
+    if (opts.jug !== undefined) {
+      av.textContent = inicial(g.jugadores[opts.jug].name);
+      av.style.setProperty('--c', PALETA[opts.jug % PALETA.length]);
+    }
+    var b = $('ovBtn'), b2 = $('ovBtn2');
     b.hidden = !boton;
     b.textContent = boton || 'Continuar';
+    b2.hidden = !opts.boton2;
+    b2.textContent = opts.boton2 || 'Cancelar';
     avisoCb = cb || null;
     $('overlay').hidden = false;
     if (boton) b.focus(); else avisoTimer = setTimeout(cerrarAviso, 1800);
   }
-  function cerrarAviso() {
+  function cerrarAviso(cancelar) {
     clearTimeout(avisoTimer);
     $('overlay').hidden = true;
     if (g) { g.aviso = false; g.ultimo = Date.now(); }
     var cb = avisoCb;
     avisoCb = null;
-    if (cb) cb();
+    if (cb && cancelar !== true) cb();
   }
   $('overlay').addEventListener('click', function (e) {
-    if ($('ovBtn').hidden || e.target.id === 'ovBtn') cerrarAviso();
+    if ($('ovBtn').hidden) { cerrarAviso(); return; }
+    if (e.target.id === 'ovBtn') cerrarAviso();
+    else if (e.target.id === 'ovBtn2') cerrarAviso(true);
   });
+  function inicial(nombre) {
+    var m = /^jugador\s*(\d)$/i.exec((nombre || '').trim());
+    if (m) return m[1];
+    return (nombre || '?').trim().charAt(0).toUpperCase() || '?';
+  }
 
   function iniciarPartida(nombres) {
     if (g && g.reloj) clearInterval(g.reloj);
     clearTimeout(avisoTimer);
     $('overlay').hidden = true;
-    g = { nombres: nombres, jugadores: repartir(nombres), turno: 0, revelada: false, aviso: false, activa: true, ultimo: Date.now(), reloj: null, dets: [] };
+    g = { nombres: nombres, jugadores: repartir(nombres), turno: 0, revelada: false, aviso: false, activa: true, ultimo: Date.now(), reloj: null, dets: [], hist: [], seg: -1 };
+    $('confeti').classList.remove('on');
     mostrar('juego');
     pedirPantallaActiva();
     render();
     var q = g.jugadores[0].qs[0];
-    anunciar('Turno de ' + nombres[0], 'Empieza con la ' + q.L, null, 'Comenzar');
+    sonido('turno');
+    anunciar('Turno de ' + nombres[0], 'Empieza con la ' + q.L, null, 'Comenzar', { jug: 0 });
     g.reloj = setInterval(tic, 200);
   }
 
@@ -226,6 +280,8 @@
     g.dets = [];
     g.jugadores.forEach(function (p, i) {
       var d = el('div', 'jug' + (i === g.turno ? ' act' : '') + (p.done ? ' fin' : ''));
+      d.style.setProperty('--c', PALETA[i % PALETA.length]);
+      d.appendChild(el('span', 'av', inicial(p.name)));
       d.appendChild(el('span', 'nom', p.name));
       d.appendChild(el('span', 'num', p.ok));
       var det = el('span', 'det');
@@ -234,6 +290,8 @@
       g.dets.push(det);
     });
 
+    $('juego').style.setProperty('--pc', PALETA[g.turno % PALETA.length]);
+    $('btnDeshacer').disabled = !g.hist.length;
     for (var i = 0; i < N; i++) bubbles[i].className = 'bubble ' + j.st[i] + (i === j.cur ? ' cur' : '');
     $('bigLetter').textContent = q.L;
     $('nOk').textContent = j.ok;
@@ -251,7 +309,7 @@
     $('acc1').hidden = anf || g.revelada;
     $('acc2').hidden = !verResp;
     $('btnPasa2').hidden = !anf;
-    $('atajos').textContent = anf ? 'A: acertó · F: falló · P: pasapalabra' : (g.revelada ? 'A: acertó · F: falló' : 'Espacio: ver respuesta · P: pasapalabra');
+    $('atajos').textContent = anf ? 'A: acertó · F: falló · P: pasapalabra · Z: deshacer' : (g.revelada ? 'A: acertó · F: falló · Z: deshacer' : 'Espacio: ver respuesta · P: pasapalabra · Z: deshacer');
     pintarReloj();
   }
 
@@ -283,10 +341,15 @@
         if (j.time <= 0) {
           j.time = 0;
           j.done = true;
+          sonido('tiempo');
           cambiarTurno('tiempo');
           return;
         }
       }
+    }
+    if (cfg.time > 0 && !g.revelada) {
+      var rest = Math.ceil(j.time);
+      if (rest <= 5 && rest !== g.seg) { g.seg = rest; sonido('tic'); }
     }
     pintarReloj();
   }
@@ -297,10 +360,28 @@
     render();
   }
 
+  function guardarHistoria() {
+    var j = activo();
+    g.hist.push({ idx: g.turno, st: j.st.slice(), cur: j.cur, ok: j.ok, bad: j.bad, done: j.done });
+    if (g.hist.length > 60) g.hist.shift();
+  }
+  function deshacer() {
+    if (!g || !g.activa || g.aviso || !g.hist.length) return;
+    var h = g.hist.pop();
+    var j = g.jugadores[h.idx];
+    j.st = h.st; j.cur = h.cur; j.ok = h.ok; j.bad = h.bad; j.done = h.done;
+    g.turno = h.idx;
+    g.revelada = false;
+    sonido('pasa');
+    render();
+  }
+
   function veredicto(acerto) {
     if (!g || !g.activa || g.aviso || !(g.revelada || esAnfitrion())) return;
     var j = activo();
     var letra = j.qs[j.cur].L;
+    guardarHistoria();
+    sonido(acerto ? 'ok' : 'bad');
     j.st[j.cur] = acerto ? 'ok' : 'bad';
     if (acerto) j.ok++; else j.bad++;
     g.revelada = false;
@@ -312,6 +393,8 @@
   function pasar() {
     if (!g || !g.activa || g.aviso || g.revelada) return;
     var j = activo();
+    guardarHistoria();
+    sonido('pasa');
     j.st[j.cur] = 'pass';
     j.cur = siguienteLetra(j, j.cur);
     render();
@@ -335,7 +418,8 @@
       termino: anterior.name + ' completó su rosco',
       tiempo: anterior.name + ' se quedó sin tiempo'
     }[motivo];
-    anunciar('Turno de ' + g.jugadores[sig].name, msg + ' · Empieza con la ' + g.jugadores[sig].qs[g.jugadores[sig].cur].L, null, 'Comenzar');
+    sonido('turno');
+    anunciar('Turno de ' + g.jugadores[sig].name, msg + ' · Empieza con la ' + g.jugadores[sig].qs[g.jugadores[sig].cur].L, null, 'Comenzar', { jug: sig });
   }
 
   function pausar() {
@@ -350,6 +434,7 @@
     clearInterval(g.reloj);
     clearTimeout(avisoTimer);
     $('overlay').hidden = true;
+    g.aviso = false;
     liberarPantalla();
 
     var orden = g.jugadores.slice().sort(function (a, b) { return (b.ok - a.ok) || (a.bad - b.bad) || (a.used - b.used); });
@@ -362,6 +447,7 @@
     podio.textContent = '';
     orden.forEach(function (p, i) {
       var li = el('li', i === 0 && !empate ? 'primero' : '');
+      li.style.setProperty('--c', PALETA[g.jugadores.indexOf(p) % PALETA.length]);
       li.appendChild(el('span', 'pos', (i + 1) + 'º'));
       li.appendChild(el('span', 'quien', p.name));
       var pt = el('span', 'puntaje', String(p.ok));
@@ -398,6 +484,35 @@
     if (lista.length > 40) rep.appendChild(el('li', '', '… y ' + (lista.length - 40) + ' más'));
     $('repasoBox').hidden = !rep.children.length;
     mostrar('final');
+    sonido('fin');
+    if (!empate) confeti();
+  }
+
+  /* ---------- Confeti ---------- */
+  function confeti() {
+    var cv = $('confeti');
+    if (!cv.getContext || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    var ctx = cv.getContext('2d');
+    var W = cv.width = window.innerWidth, H = cv.height = window.innerHeight;
+    cv.classList.add('on');
+    var ps = [];
+    for (var i = 0; i < 130; i++) {
+      ps.push({ x: Math.random() * W, y: -20 - Math.random() * H * 0.6, w: 6 + Math.random() * 6, h: 10 + Math.random() * 8,
+        vx: -1.5 + Math.random() * 3, vy: 2 + Math.random() * 3.5, r: Math.random() * 6, vr: -0.2 + Math.random() * 0.4,
+        c: PALETA[i % PALETA.length] });
+    }
+    var fin = Date.now() + 4200;
+    (function cuadro() {
+      ctx.clearRect(0, 0, W, H);
+      var vivo = false;
+      ps.forEach(function (p) {
+        p.x += p.vx; p.y += p.vy; p.r += p.vr;
+        if (p.y < H + 30) vivo = true;
+        ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.fillStyle = p.c; ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); ctx.restore();
+      });
+      if (vivo && Date.now() < fin) requestAnimationFrame(cuadro);
+      else { ctx.clearRect(0, 0, W, H); cv.classList.remove('on'); }
+    })();
   }
 
   /* ---------- Pantalla ---------- */
@@ -425,8 +540,10 @@
   $('btnMal').addEventListener('click', function () { veredicto(false); });
   $('btnPausa').addEventListener('click', pausar);
   $('btnTerminar').addEventListener('click', function () {
-    if (window.confirm('¿Terminar la partida ahora?')) terminarPartida();
+    if (!g || !g.activa || g.aviso) return;
+    anunciar('¿Terminar la partida?', 'Se cuentan los puntos que hay hasta ahora', terminarPartida, 'Sí, terminar', { boton2: 'Seguir jugando' });
   });
+  $('btnDeshacer').addEventListener('click', deshacer);
   $('btnPantalla').addEventListener('click', function () {
     try {
       if (document.fullscreenElement) document.exitFullscreen();
@@ -442,6 +559,7 @@
     var k = e.key.toLowerCase();
     if (g.aviso) { if ((k === 'enter' || k === ' ') && !$('ovBtn').hidden) { e.preventDefault(); cerrarAviso(); } return; }
     if (k === 'escape') { pausar(); return; }
+    if (k === 'z' || k === 'backspace') { e.preventDefault(); deshacer(); return; }
     if (esAnfitrion()) {
       if (k === 'a' || k === '1') veredicto(true);
       else if (k === 'f' || k === '2') veredicto(false);

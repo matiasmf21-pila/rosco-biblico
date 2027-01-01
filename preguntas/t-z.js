@@ -5,7 +5,7 @@ Object.assign(window.BANCO, {
 T: [
   ['p',1,'Timoteo','Joven colaborador de Pablo, criado por su madre y su abuela en la fe; recibió dos cartas del apóstol.'],
   ['p',1,'Tomás','Apóstol que dudó de la resurrección hasta tocar las heridas de Jesús.'],
-  ['p',2,'Tito','Colaborador de Pablo, dejado en Creta para organizar las iglesias.'],
+  ['p',2,'Tito','Colaborador de Pablo, dejado en Creta para organizar las congregaciones.'],
   ['p',3,'Tamar','Nuera de Judá que se disfrazó para obtener descendencia, madre de Pérez.'],
   ['p',3,'Tadeo','Uno de los doce apóstoles, también llamado Judas hijo de Jacobo.'],
   ['p',3,'Taré','Padre de Abrahán, que salió de Ur hacia Canaán pero se detuvo en Harán.'],
@@ -17,7 +17,7 @@ T: [
   ['l',2,'Tiro','Ciudad fenicia famosa por sus mercaderes y por su rey Hiram.'],
   ['l',2,'Tarso','Ciudad de Cilicia donde nació Pablo.'],
   ['l',2,'Tesalónica','Ciudad de Macedonia a cuyos cristianos escribió Pablo dos cartas.'],
-  ['l',3,'Tiatira','Ciudad de Asia, una de las siete iglesias, de donde era Lidia.'],
+  ['l',3,'Tiatira','Ciudad de Asia, una de las siete congregaciones, de donde era Lidia.'],
   ['l',3,'Troas','Puerto de Asia Menor donde Pablo tuvo la visión del varón macedonio.'],
   ['l',3,'Tabor','Monte de Galilea donde Débora y Barac reunieron su ejército.'],
   ['l',3,'Tecoa','Pueblo de Judá de donde era el profeta Amós.'],
@@ -33,7 +33,7 @@ T: [
   ['o',2,'Talentos','Monedas de una parábola de Jesús en que un amo reparte cinco, dos y uno entre sus siervos.'],
   ['o',1,'Trigo','Cereal que Jesús comparó con la cizaña en una parábola.'],
   ['o',2,'Tesoro','Lo que Jesús dijo que no acumuláramos en la tierra, donde la polilla y el orín corrompen.'],
-  ['o',2,'Tesalonicenses','Dos cartas de Pablo a una iglesia de Macedonia que esperaba el regreso de Jesús.']
+  ['o',2,'Tesalonicenses','Dos cartas de Pablo a una congregación de Macedonia que esperaba el regreso de Jesús.']
 ],
 U: [
   ['p',3,'Urías','Soldado hitita, esposo de Betsabé, a quien el rey envió al frente de batalla para que muriera.','Urías el heteo'],

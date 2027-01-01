@@ -25,6 +25,9 @@
     P: [
       ['p',3,'Pérez','Hijo gemelo de Judá y Tamar, antepasado de David, cuyo nombre recuerda que se abrió paso al nacer.','Fares']
     ],
+    S: [
+      ['o',3,'Superintendente','Cargo de supervisión en la congregación cuyos requisitos Pablo detalla en sus cartas a Timoteo y a Tito.','Obispo']
+    ],
     T: [
       ['o',2,'Testigos de Jehová','Nombre que Isaías 43:10 aplica al pueblo que Dios escogió para dar a conocer a su Creador.']
     ]

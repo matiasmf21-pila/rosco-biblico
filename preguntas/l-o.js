@@ -14,7 +14,7 @@ L: [
   ['p',3,'Lois','Abuela de Timoteo, de fe no fingida.'],
   ['l',2,'Líbano','Tierra de montes famosos por sus cedros, que usó Salomón para el templo.'],
   ['l',3,'Listra','Ciudad donde Pablo sanó a un cojo y la gente quiso adorarlo como a un dios.'],
-  ['l',3,'Laodicea','Ciudad de Asia, una de las siete iglesias de Apocalipsis, reprendida por ser "tibia".'],
+  ['l',3,'Laodicea','Ciudad de Asia, una de las siete congregaciones de Apocalipsis, reprendida por ser "tibia".'],
   ['l',3,'Luz','Primer nombre de la ciudad que Jacob llamó Betel.'],
   ['o',3,'Leviatán','Monstruo marino descrito en los libros de Job y de los Salmos.'],
   ['o',2,'Legión','Nombre que dio el endemoniado de Gadara, porque eran muchos demonios.'],
@@ -106,7 +106,6 @@ O: [
   ['o',1,'Oración','Comunicación con Dios; Jesús enseñó una que empieza con "Padre nuestro".'],
   ['o',2,'Ofrenda','Lo que Caín y Abel llevaron ante Dios.'],
   ['o',2,'Olivo','Árbol cuya rama trajo en el pico una paloma después del diluvio.'],
-  ['o',3,'Obispo','Término que significa "supervisor", cargo de la iglesia en las cartas pastorales.'],
   ['o',2,'Oriente','Punto cardinal de donde vinieron los magos.'],
   ['o',3,'Oso','Fiera que David mató junto con un león para proteger sus ovejas.']
 ]
