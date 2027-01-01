@@ -3,15 +3,14 @@
 (function () {
   var EXTRA = {
     B: [
-      ['p',3,'Barzilai','Anciano de Galaad que proveyó a David en Mahanaim y rehusó su invitación a vivir en la corte.'],
+      ['p',3,'Barzilái','Anciano de Galaad que proveyó a David en Mahanaim y rehusó su invitación a vivir en la corte.'],
       ['p',3,'Berenice','Hermana del rey Agripa, presente cuando Pablo se defendió en Cesarea.','Bernice'],
       ['l',3,'Bet-semes','Ciudad adonde las vacas llevaron el arca devuelta por los filisteos.','Betsemes'],
       ['o',1,'Barca','Embarcación desde la cual Jesús enseñaba a la multitud que estaba en la orilla.'],
       ['o',2,'Bendición','Palabra de favor, como la que Isaac dio a Jacob creyendo que era Esaú.']
     ],
     C: [
-      ['p',3,'Cetura','Esposa de Abrahán después de la muerte de Sara.'],
-      ['p',3,'Cleofas','Discípulo que caminaba hacia Emaús con otro cuando Jesús resucitado se les unió.'],
+      ['p',3,'Cleopas','Discípulo que caminaba hacia Emaús con otro cuando Jesús resucitado se les unió.','Cleofas'],
       ['p',3,'Crispo','Principal de la sinagoga de Corinto que creyó con toda su casa.'],
       ['l',3,'Corazín','Ciudad de Galilea reprendida por Jesús por no arrepentirse a pesar de sus milagros.'],
       ['l',3,'Cencreas','Puerto de Corinto donde Pablo se rapó la cabeza por un voto.'],
@@ -42,7 +41,7 @@
     ],
     H: [
       ['p',3,'Hamor','Príncipe de Siquem cuyo hijo agravió a Dina.'],
-      ['p',3,'Hilcías','Sumo sacerdote que halló el libro de la ley en el templo en tiempos de Josías.'],
+      ['p',3,'Hilquías','Sumo sacerdote que halló el libro de la ley en el templo en tiempos de Josías.','Hilcías'],
       ['l',3,'Hesbón','Ciudad del rey amorreo Sehón, conquistada por Israel al este del Jordán.'],
       ['l',3,'Hazor','Ciudad cananea cuyo rey Jabín fue derrotado por Josué.'],
       ['l',3,'Hinom','Valle junto a Jerusalén donde algunos reyes sacrificaron a sus hijos.'],

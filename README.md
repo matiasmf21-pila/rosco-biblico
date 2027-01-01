@@ -70,9 +70,9 @@ Cuando la respuesta no empieza con la letra (como en la X), el juego muestra aut
 
 Los nombres y términos siguen la Traducción del Nuevo Mundo (edición de estudio en wol.jw.org): Abrahán, Boaz, Pérez, Jesé, Ageo, Elí, Hofní, Peniná, Elcaná, Jokébed, Hamán, "madero de tormento", "congregación", "espíritu santo", Har–Magedón, etc. Las pistas son paráfrasis propias, no texto de la Biblia.
 
-Se comprobaron en wol.jw.org: Génesis 5, Éxodo 6, Jueces 4, 1 Samuel 1, 1 Reyes 16, Ester 1, Juan 19, Romanos 16, Ageo 1 y Josué 8, entre otros.
+Se comprobó en wol.jw.org (búsquedas en la edición de estudio, en español) la escritura de estos nombres, y las respuestas ya usan esa forma; la grafía anterior queda como alternativa visible: Queturá, Kedorlaomer, Nemrod, Gómer, Mefibóset, Is-Bóset, Bat-Seba, Guehazí, Rehoboam, Hilquías, Huldá, Quis, Simeí, Barzilái, Abigaíl, Nekó, Bezalel, Tíquico, Áquila, Capernaúm, Beer-Seba, Mamré, Macpelá, Guihón, Zóar, Nahúm, Pasjur, Uzá, Kemós, Akís, Finehás, Hofní, Cleopas y Jokébed. También se confirmaron Betzata, Siloam, Jetró, Hamán, Jeroboán, Ehúd, Sadrac, Mesac, Abednego y los de Génesis 5, Éxodo 6, Jueces 4, 1 Samuel 1, 1 Reyes 16, Ester 1, Juan 19, Romanos 16, Ageo 1 y Josué 8.
 
-**Sin comprobar todavía** (conviene que los revises vos): Betzata, Siloam, Jetró, Moria, Bet-sémes, Cleofás/Clopas, Hamán, Asá, Guerizim y las pistas históricas o de cifras. Si alguna no coincide, se corrige en `preguntas/` (o en `preguntas/tnm.js`, que suma entradas adaptadas).
+**Sin comprobar todavía** (conviene que los revises vos): Jacobo/Santiago, Lucero (Isaías 14:12), Mamón, Uzías/Ozías, Hosanna, Aleluya, Emmanuel, Tumim/Urim, Nehustán, Bet-sémes, Moria, Asá, Guerizim, Berenice, Ramesés, Gadara, Tértulo, Tubal-caín, Janes y Jambres, Elisabet, y las pistas históricas o de cifras. Si alguna no coincide, se corrige en `preguntas/` (o en `preguntas/tnm.js`, que suma entradas adaptadas).
 
 ## Si más adelante querés ranking o historial entre dispositivos
 
