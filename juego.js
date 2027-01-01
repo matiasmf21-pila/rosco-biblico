@@ -8,6 +8,7 @@
 
   var BANCO_BIBLICO = window.BANCO || {};
   var ATALAYA = window.ATALAYA || [];
+  var PERSONAJES = window.PERSONAJES || [];
   var LETRAS = 'ABCDEFGHIJLMNOPQRSTUVXZ'.split('');
   var BANCO = BANCO_BIBLICO;
   var ORDEN = [];
@@ -595,8 +596,11 @@
   });
 
   /* ---------- Qué jugar: rosco bíblico o un artículo de La Atalaya ---------- */
+  function tipoDe(a) { return a && a.id.indexOf('p-') === 0 ? 'personaje' : 'atalaya'; }
+  function listaDe(tipo) { return tipo === 'personaje' ? PERSONAJES : ATALAYA; }
   function buscarArticulo(id) {
-    for (var i = 0; i < ATALAYA.length; i++) if (ATALAYA[i].id === id) return ATALAYA[i];
+    var todos = ATALAYA.concat(PERSONAJES);
+    for (var i = 0; i < todos.length; i++) if (todos[i].id === id) return todos[i];
     return null;
   }
   function cambiarFuente(id) {
@@ -608,31 +612,12 @@
     construirRing();
     pintarFuente();
   }
-  function pintarFuente() {
-    var esAt = !!articulo;
-    Array.prototype.forEach.call(document.querySelectorAll('#fuente button'), function (b) {
-      b.setAttribute('aria-pressed', String((b.dataset.v === 'atalaya') === esAt));
-    });
-    $('listaAtalaya').hidden = !esAt && cfg.fuente === 'biblico' && !$('fuente').dataset.abierto;
-    Array.prototype.forEach.call(document.querySelectorAll('#listaAtalaya button[data-id]'), function (b) {
-      b.setAttribute('aria-pressed', String(articulo && b.dataset.id === articulo.id));
-    });
-    Array.prototype.forEach.call(document.querySelectorAll('.solo-biblico'), function (f) { f.hidden = esAt; });
-    $('titulo').textContent = esAt ? 'Rosco de La Atalaya' : 'Rosco Bíblico';
-    if (esAt) {
-      var n = 0;
-      ORDEN.forEach(function (L) { n += BANCO[L].length; });
-      $('infoBanco').textContent = articulo.semana + ' · «' + articulo.titulo + '» · hasta ' + N + ' letras · ' + n + ' preguntas';
-    } else {
-      var total = 0;
-      ORDEN.forEach(function (L) { total += BANCO[L].length; });
-      $('infoBanco').textContent = total + ' preguntas · ' + N + ' letras · para jugar en familia o con amigos';
-    }
-  }
-  (function armarLista() {
+  var tipoAbierto = '';
+  function armarLista(tipo) {
     var cont = $('listaAtalaya');
+    cont.textContent = '';
     var mes = '';
-    ATALAYA.forEach(function (a) {
+    listaDe(tipo).forEach(function (a) {
       if (a.mes !== mes) { mes = a.mes; cont.appendChild(el('div', 'mes-at', mes)); }
       var b = el('button', 'art-at');
       b.type = 'button';
@@ -641,15 +626,40 @@
       b.appendChild(el('span', 'tit-at', a.titulo));
       cont.appendChild(b);
     });
-  })();
+    tipoAbierto = tipo;
+  }
+  function pintarFuente() {
+    var tipo = articulo ? tipoDe(articulo) : (tipoAbierto || '');
+    Array.prototype.forEach.call(document.querySelectorAll('#fuente button'), function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.v === (tipo || 'biblico')));
+    });
+    if (tipo && tipoAbierto !== tipo) armarLista(tipo);
+    $('listaAtalaya').hidden = !tipo;
+    Array.prototype.forEach.call(document.querySelectorAll('#listaAtalaya button[data-id]'), function (b) {
+      b.setAttribute('aria-pressed', String(!!articulo && b.dataset.id === articulo.id));
+    });
+    var esAt = !!articulo;
+    Array.prototype.forEach.call(document.querySelectorAll('.solo-biblico'), function (f) { f.hidden = esAt; });
+    $('titulo').textContent = !esAt ? 'Rosco Bíblico' : (tipo === 'personaje' ? 'Rosco de ' + articulo.titulo : 'Rosco de La Atalaya');
+    var n = 0;
+    ORDEN.forEach(function (L) { n += BANCO[L].length; });
+    if (esAt) {
+      var cab = tipo === 'personaje' ? articulo.semana : articulo.semana + ' · «' + articulo.titulo + '»';
+      $('infoBanco').textContent = cab + ' · hasta ' + N + ' letras · ' + n + ' preguntas';
+    } else {
+      $('infoBanco').textContent = n + ' preguntas · ' + N + ' letras · para jugar en familia o con amigos';
+    }
+  }
   $('fuente').addEventListener('click', function (e) {
     var b = e.target.closest('button');
     if (!b) return;
-    if (b.dataset.v === 'biblico') { $('fuente').dataset.abierto = ''; cambiarFuente('biblico'); }
-    else {
-      $('fuente').dataset.abierto = '1';
-      if (!articulo && ATALAYA.length) cambiarFuente(ATALAYA[0].id); else pintarFuente();
-    }
+    var v = b.dataset.v;
+    if (v === 'biblico') { tipoAbierto = ''; cambiarFuente('biblico'); return; }
+    var lista = listaDe(v);
+    if (!lista.length) return;
+    if (articulo && tipoDe(articulo) === v) { pintarFuente(); return; }
+    armarLista(v);
+    cambiarFuente(lista[0].id);
   });
   $('listaAtalaya').addEventListener('click', function (e) {
     var b = e.target.closest('button[data-id]');
@@ -658,7 +668,6 @@
 
   /* ---------- Inicio ---------- */
   var elegido = cfg.fuente !== 'biblico' ? buscarArticulo(cfg.fuente) : null;
-  if (elegido) $('fuente').dataset.abierto = '1';
   articulo = elegido;
   usarBanco(elegido ? elegido.banco : BANCO_BIBLICO);
   construirRing();

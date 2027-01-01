@@ -89,3 +89,10 @@ Para sumar otro artículo, agregá un objeto a la lista de `preguntas/atalaya.js
 ## Si más adelante querés ranking o historial entre dispositivos
 
 Este modo no lo necesita, pero se puede sumar Firebase (Firestore) para guardar puntajes y nombres. Hoy no está incluido para mantener el juego simple y sin dependencias.
+
+## Roscos de personajes
+
+En "Qué querés jugar" la opción **Personaje** arma un rosco con preguntas solo sobre esa persona bíblica. Los datos están en `preguntas/personajes.js` (mismo formato que La Atalaya; para sumar otro personaje se agrega un objeto con `id` que empiece con `p-`).
+
+- **Josías** (67 preguntas, 19 letras): armado con datos de la Biblia (2 Reyes 22-23, 2 Crónicas 34-35) y de publicaciones de JW en wol.jw.org (Perspicacia y otros artículos). Las pistas son paráfrasis propias.
+- Sin verificar: los datos se leyeron a través de resúmenes automáticos de las páginas, no del texto completo; conviene repasar las pistas antes de jugar. Las fechas (659-629 a. E.C.) salen de Perspicacia.
