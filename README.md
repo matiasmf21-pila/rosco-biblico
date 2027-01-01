@@ -84,7 +84,7 @@ También se comprobaron Tértulo, Uzías, Moria (tierra de Moria), Raamsés (Éx
 
 En la pantalla de inicio, "Qué querés jugar" permite elegir entre el rosco bíblico y un artículo de estudio de La Atalaya, organizados por mes y semana. Cada artículo tiene su propio rosco con las letras que salen de sus puntos clave (personajes, lugares, libros y conceptos), y las pistas siguen las preguntas de estudio del artículo. Están cargados el de la semana del 28 de diciembre al 3 de enero y los de enero de 2027 (4-10, 11-17, 18-24 y 25-31).
 
-Para sumar otro artículo, agregá un objeto a la lista de `preguntas/atalaya.js` con `id`, `mes`, `semana`, `titulo` y las entradas `[respuesta, dificultad, pista, alternativas]`. La letra del rosco es la inicial de la respuesta. Las pistas son paráfrasis propias, no texto de la revista.
+Para sumar otro artículo, agregá un objeto a la lista de `preguntas/atalaya.js` con `id`, `mes`, `semana`, `titulo` y las entradas `[respuesta, dificultad, pista, alternativas]`. La letra del rosco es la inicial de la respuesta. Las pistas son paráfrasis propias, no texto de la revista. Cada artículo tiene de 50 a 60 preguntas (personajes, lugares, libros y los puntos clave de cada párrafo). Para que dos jugadores no reciban la misma pregunta, el rosco usa solo las letras que tienen al menos una pregunta por jugador; con muchos jugadores puede quedar con menos letras.
 
 ## Si más adelante querés ranking o historial entre dispositivos
 

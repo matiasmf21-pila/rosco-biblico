@@ -13,9 +13,15 @@
   var ORDEN = [];
   var N = 0;
   var articulo = null; // null = rosco bíblico; si no, el artículo de La Atalaya elegido
-  function usarBanco(banco) {
+  /* min: cantidad mínima de preguntas por letra. En los artículos de La Atalaya se pide una por jugador
+     para que nadie repita pregunta; si así quedan muy pocas letras, se baja el mínimo. */
+  function usarBanco(banco, min) {
     BANCO = banco;
-    ORDEN = LETRAS.filter(function (l) { return BANCO[l] && BANCO[l].length; });
+    var m = min || 1;
+    do {
+      ORDEN = LETRAS.filter(function (l) { return BANCO[l] && BANCO[l].length >= m; });
+      m--;
+    } while (min && ORDEN.length < 10 && m >= 1);
     N = ORDEN.length;
   }
   usarBanco(BANCO_BIBLICO);
@@ -274,6 +280,7 @@
     if (g && g.reloj) clearInterval(g.reloj);
     clearTimeout(avisoTimer);
     $('overlay').hidden = true;
+    if (articulo) { usarBanco(articulo.banco, nombres.length); construirRing(); }
     g = { nombres: nombres, jugadores: repartir(nombres), turno: 0, revelada: false, aviso: false, activa: true, ultimo: Date.now(), reloj: null, dets: [], hist: [], seg: -1 };
     $('confeti').classList.remove('on');
     mostrar('juego');
@@ -615,7 +622,7 @@
     if (esAt) {
       var n = 0;
       ORDEN.forEach(function (L) { n += BANCO[L].length; });
-      $('infoBanco').textContent = articulo.semana + ' · «' + articulo.titulo + '» · ' + N + ' letras · ' + n + ' preguntas';
+      $('infoBanco').textContent = articulo.semana + ' · «' + articulo.titulo + '» · hasta ' + N + ' letras · ' + n + ' preguntas';
     } else {
       var total = 0;
       ORDEN.forEach(function (L) { total += BANCO[L].length; });
