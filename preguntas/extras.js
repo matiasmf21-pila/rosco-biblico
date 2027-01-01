@@ -5,7 +5,7 @@
     B: [
       ['p',3,'Barzilái','Anciano de Galaad que proveyó a David en Mahanaim y rehusó su invitación a vivir en la corte.'],
       ['p',3,'Berenice','Hermana del rey Agripa, presente cuando Pablo se defendió en Cesarea.','Bernice'],
-      ['l',3,'Bet-semes','Ciudad adonde las vacas llevaron el arca devuelta por los filisteos.','Betsemes'],
+      ['l',3,'Bet-Semes','Ciudad adonde las vacas llevaron el arca devuelta por los filisteos.','Betsemes'],
       ['o',1,'Barca','Embarcación desde la cual Jesús enseñaba a la multitud que estaba en la orilla.'],
       ['o',2,'Bendición','Palabra de favor, como la que Isaac dio a Jacob creyendo que era Esaú.']
     ],

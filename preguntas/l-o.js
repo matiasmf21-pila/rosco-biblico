@@ -51,7 +51,7 @@ M: [
   ['l',2,'Macedonia','Región de Grecia adonde Pablo fue llamado en una visión por un hombre que pedía ayuda.'],
   ['l',2,'Malta','Isla donde naufragó Pablo y fue mordido por una víbora.'],
   ['l',3,'Mizpa','Lugar donde Labán y Jacob levantaron un montón de piedras como testimonio.'],
-  ['l',2,'Moria','Monte adonde Abrahán fue a sacrificar a Isaac.'],
+  ['l',2,'Moria','Tierra a la que Dios mandó a Abrahán para que ofreciera allí a su hijo Isaac.'],
   ['l',3,'Mamré','Encinar donde Abrahán recibió a tres visitantes y se anunció el nacimiento de Isaac.'],
   ['l',3,'Macpelá','Cueva que Abrahán compró a los hititas para sepultar a Sara.'],
   ['l',3,'Magdala','Pueblo junto al mar de Galilea, de donde era una de las seguidoras de Jesús.'],

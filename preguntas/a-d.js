@@ -41,7 +41,7 @@ A: [
   ['o',1,'Arca','Embarcación gigante de madera de gofer, construida para salvar del diluvio a una familia y a los animales.','Arca de Noé'],
   ['o',2,'Arca del pacto','Cofre cubierto de oro, con un propiciatorio encima, que guardaba las tablas de la ley.','Arca del testimonio'],
   ['o',1,'Amén','Palabra hebrea que significa "así sea" y con la que se cierran las oraciones.'],
-  ['o',2,'Aleluya','Exclamación hebrea de alabanza que significa "alabad a Jah".'],
+  ['o',2,'Aleluya','Exclamación hebrea de alabanza que significa "alaben a Jah".'],
   ['o',2,'Alfa','Primera letra del alfabeto griego; junto con la última, es un título que Jehová se da en el libro de Revelación.'],
   ['o',1,'Apóstol','Palabra griega que significa "enviado"; título de los doce que escogió Jesús.']
 ],

@@ -76,7 +76,9 @@ Además se comprobó: Santiago hijo de Zebedeo (Mateo 4:21), Revelación (Rev. 1
 
 Además se comprobó: Hebreos 11:1 (fe), Hechos 17:23 (Dios Desconocido), Filipenses 4:4, Habacuc 2:4 (el justo vivirá por su fidelidad), Revelación 2:13 y 3:1 (Pérgamo, Sardis), Emmanuel (Mateo 1:23), Riquezas (Mateo 6:24, la TNM no usa "Mamón") y El Cantar de los Cantares.
 
-**Sin comprobar todavía** (conviene que los revises vos): Uzías/Ozías, Hosanna, Aleluya, Tumim/Urim, Nehustán, Bet-sémes, Moria, Asá, Guerizim, Berenice, Ramesés, Gadara, Tértulo, Tubal-caín, Janes y Jambres, Elisabet, y las pistas históricas o de cifras. Si alguna no coincide, se corrige en `preguntas/` (o en `preguntas/tnm.js`).
+También se comprobaron Tértulo, Uzías, Moria (tierra de Moria), Raamsés (Éx 1:11), Bet-Semes, Guerizim, Nehustán, Urim y Tumim, Asá, Berenice, Janes y Jambres, Tubal-caín, Elisabet, Gadara (la TNM dice "región de los gadarenos") y Aleluya ("alaben a Jah").
+
+**Sin comprobar todavía** (conviene que los revises vos): Hosanna y las pistas históricas o con cifras (fechas, edades, cantidades). Si alguna no coincide, se corrige en `preguntas/` (o en `preguntas/tnm.js`).
 
 ## Si más adelante querés ranking o historial entre dispositivos
 

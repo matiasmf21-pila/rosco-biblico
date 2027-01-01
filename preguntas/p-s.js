@@ -56,7 +56,7 @@ R: [
   ['p',3,'Rizpa','Concubina de Saúl que veló los cuerpos de sus hijos ahorcados para protegerlos de las aves.'],
   ['p',3,'Rode','Criada de la casa de María, madre de Juan Marcos, que reconoció la voz de Pedro y olvidó abrirle.'],
   ['p',3,'Rufo','Hijo de Simón de Cirene, a quien obligaron a llevar el madero de Jesús.'],
-  ['l',3,'Ramesés','Ciudad de almacenes que los israelitas edificaron para el faraón.','Ramsés'],
+  ['l',3,'Raamsés','Ciudad de almacenes que los israelitas edificaron para el faraón.','Ramesés, Ramsés'],
   ['l',1,'Roma','Capital del imperio, adonde Pablo fue llevado preso.'],
   ['l',3,'Ramá','Ciudad donde vivió y fue sepultado Samuel.'],
   ['l',3,'Refidim','Lugar del desierto donde Moisés golpeó la roca y brotó agua, y donde Amalec atacó.'],
