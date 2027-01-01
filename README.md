@@ -102,4 +102,6 @@ En "Qué querés jugar" la opción **Personaje** arma un rosco con preguntas sol
 - **Apóstol Pablo** (60 preguntas), **Apóstol Pedro** (59), **Rey David** (55) y **Moisés** (55), con 18–20 letras cada uno.
 - Armados con el relato bíblico (TNM) y datos de wol.jw.org (Perspicacia, artículos de La Atalaya, Biblia de estudio). Pistas en paráfrasis propia.
 - Verificado en wol.jw.org: datos de familia y oficio, viajes, negaciones de Pedro, reinado de David (40 años: 7 y medio en Hebrón y 33 en Jerusalén), muerte de Moisés en el monte Nebo, etc.
-- Sin verificar con búsqueda puntual (salen del relato bíblico, de memoria): varios detalles menores y algunas grafías de la TNM (p. ej. Séfora, Gersón, Derbe, Sergio Paulo, Eutico, Lida, Rode, Mefibóset). Conviene repasarlas.
+- Ampliación (`preguntas/personajes3.js`): ahora cada personaje tiene 75–84 preguntas y 16–19 letras con 4 o más preguntas, suficiente para 4 jugadores sin repetir. Para 5 o más jugadores puede haber repetidas en algunas letras.
+- Grafías verificadas en wol.jw.org: Ziporá, Guersom, Eliezer, Reuel/Jetró, Mefibóset, Zibá, Eutico, Derbe, Sergio Paulo, Elimas, Bar-Jesús, Rode, Tabita/Dorcas, Hobab.
+- Sin verificar con búsqueda puntual (salen del relato bíblico): Lida, Lo-Debar, Obed-edom, Husai, Guiló, Rabá, Bet-Peor y otros detalles menores. Conviene repasarlos.
