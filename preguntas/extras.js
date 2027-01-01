@@ -19,7 +19,7 @@
     ],
     D: [
       ['o',2,'Dones','Capacidades que el Espíritu reparte a cada uno, según 1 Corintios 12.','Dones espirituales'],
-      ['o',2,'Dragón','Nombre con que el Apocalipsis describe a la serpiente antigua.']
+      ['o',2,'Dragón','Nombre con que el Revelación describe a la serpiente antigua.']
     ],
     E: [
       ['p',3,'Eglón','Rey muy gordo de Moab, a quien mató el juez Ehúd con una espada.'],
@@ -61,7 +61,6 @@
     ],
     L: [
       ['l',3,'Lida','Ciudad donde Pedro sanó a un paralítico llamado Eneas.','Lidda'],
-      ['o',3,'Lucero','Título de un ser caído que Isaías llama "hijo de la mañana".'],
       ['o',2,'Libro de la vida','Registro celestial donde están escritos los nombres de los redimidos.']
     ],
     M: [

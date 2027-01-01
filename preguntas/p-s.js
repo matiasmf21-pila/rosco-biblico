@@ -2,6 +2,7 @@
 window.BANCO = window.BANCO || {};
 Object.assign(window.BANCO, {
 P: [
+  ['o',2,'Palabra','Título del Hijo de Dios antes de venir a la tierra, que Juan usa al comienzo de su evangelio.','Verbo, Logos'],
   ['p',1,'Pedro','Pescador de Galilea, apóstol que caminó sobre el agua y negó tres veces a su Maestro.','Simón Pedro'],
   ['p',1,'Pablo','Antes llamado Saulo, fariseo perseguidor que se convirtió camino a Damasco y escribió muchas cartas.'],
   ['p',1,'Pilato','Gobernador romano que se lavó las manos antes de entregar a Jesús para ser ejecutado.'],
@@ -10,9 +11,9 @@ P: [
   ['p',3,'Parmenas','Uno de los siete hombres elegidos junto con Esteban para servir a las mesas.'],
   ['p',3,'Pasjur','Sacerdote que hizo azotar a Jeremías y lo puso en el cepo.','Pasur'],
   ['l',3,'Peniel','Nombre que Jacob dio al lugar donde luchó con un hombre, porque había visto a Dios cara a cara.'],
-  ['l',2,'Patmos','Isla del mar Egeo donde Juan estuvo desterrado y recibió el Apocalipsis.'],
+  ['l',2,'Patmos','Isla del mar Egeo donde Juan estuvo desterrado y recibió el Revelación.'],
   ['l',3,'Pafos','Ciudad de Chipre donde un procónsul creyó y el mago Elimas quedó ciego.'],
-  ['l',3,'Pérgamo','Ciudad de Asia, una de las siete congregaciones, donde estaba "el trono de Satanás".'],
+  ['l',3,'Pérgamo','Ciudad de Asia, una de las siete congregaciones, descrita como el lugar donde estaba el trono de Satanás.'],
   ['l',2,'Persia','Imperio de Ciro y de Asuero que dominó a Babilonia.'],
   ['o',1,'Pentecostés','Fiesta judía en que el espíritu santo descendió sobre los discípulos.'],
   ['o',1,'Pascua','Fiesta que recuerda la salida de Egipto, cuando el ángel pasó de largo las casas marcadas con sangre.'],
@@ -42,6 +43,8 @@ Q: [
   ['p',3,'Eliaquim','Mayordomo de Ezequías a quien Isaías anunció que pondría sobre su hombro la llave de la casa de David.']
 ],
 R: [
+      ['o',3,'Resplandeciente','Título que Isaías 14 da al rey de Babilonia, que decía en su corazón que elevaría su trono sobre las estrellas de Dios.','Lucero'],
+  ['o',1,'Revelación','Último libro de la Biblia, escrito por Juan en la isla de Patmos.','Apocalipsis'],
   ['p',1,'Rut','Moabita que no quiso dejar a su suegra y terminó espigando en el campo de Boaz.','Ruth'],
   ['p',1,'Raquel','Hija de Labán y esposa amada de Jacob, madre de José y Benjamín.'],
   ['p',1,'Rebeca','Esposa de Isaac, hallada junto a un pozo por el siervo de Abrahán, a quien ofreció agua para sus camellos.'],
@@ -66,6 +69,7 @@ R: [
   ['o',2,'Rabí','Título que significa "maestro", con el que se dirigían a Jesús.','Rabino']
 ],
 S: [
+  ['p',2,'Santiago hijo de Zebedeo','Apóstol pescador, hermano de Juan; fue el primero de los doce en morir por su fe.','Jacobo'],
   ['p',1,'Sansón','Juez de fuerza extraordinaria cuyo secreto estaba en su cabello.'],
   ['p',1,'Salomón','Hijo de David, rey famoso por su sabiduría y constructor del templo.'],
   ['p',1,'Samuel','Niño que oyó la voz de Dios en el santuario de Siló y llegó a ser profeta y juez.'],
@@ -93,7 +97,7 @@ S: [
   ['l',3,'Sidón','Ciudad fenicia, hermana de Tiro, que Jesús menciona en sus reproches a ciudades que no se arrepintieron.'],
   ['l',3,'Siloam','Estanque de Jerusalén donde Jesús mandó lavarse a un ciego de nacimiento.'],
   ['l',3,'Sarepta','Pueblo de Sidón donde Elías pidió pan a una viuda que tenía un poco de harina y aceite.'],
-  ['l',3,'Sardis','Ciudad de Asia, una de las siete congregaciones, a la que se dijo: "tienes nombre de que vives, y estás muerto".'],
+  ['l',3,'Sardis','Ciudad de Asia, una de las siete congregaciones; se le dijo que tenía fama de estar viva, pero estaba muerta.'],
   ['l',2,'Siria','Nación vecina del norte, cuya capital era Damasco.'],
   ['o',1,'Salmos','Libro de 150 cantos de alabanza y oración, muchos atribuidos a David.'],
   ['o',1,'Sábado','Día de reposo, séptimo día de la semana.'],

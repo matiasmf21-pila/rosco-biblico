@@ -23,7 +23,7 @@ E: [
   ['p',3,'Enós','Hijo de Set, en cuyo tiempo los hombres comenzaron a invocar el nombre de Jehová.'],
   ['p',3,'Elimas','Mago judío de Pafos que se opuso a Pablo y quedó ciego por un tiempo.'],
   ['p',3,'Edom','Otro nombre de Esaú, y de la tierra de sus descendientes al sur del mar Muerto.'],
-  ['l',3,'Esmirna','Ciudad de Asia, una de las siete congregaciones de Apocalipsis, llamada a ser fiel hasta la muerte.'],
+  ['l',3,'Esmirna','Ciudad de Asia, una de las siete congregaciones de Revelación, llamada a ser fiel hasta la muerte.'],
   ['l',2,'Éfeso','Ciudad de Asia con un templo famoso de Diana, donde Pablo pasó unos tres años.'],
   ['l',1,'Egipto','Tierra del Nilo donde Israel fue esclavo y adonde huyeron José, María y Jesús.'],
   ['l',1,'Edén','Jardín donde vivieron los primeros seres humanos, regado por un río que se dividía en cuatro brazos.'],
@@ -34,7 +34,7 @@ E: [
   ['l',3,'Endor','Lugar donde Saúl consultó a una adivina antes de su última batalla.'],
   ['l',3,'Elim','Oasis del desierto con doce fuentes de agua y setenta palmeras.'],
   ['o',1,'Evangelio','Palabra que significa "buena noticia"; nombre de cuatro libros sobre la vida de Jesús.'],
-  ['o',2,'Eclesiastés','Libro de sabiduría atribuido a Salomón que comienza con "vanidad de vanidades".'],
+  ['o',2,'Eclesiastés','Libro de sabiduría atribuido a Salomón que insiste en que todo lo humano es vanidad.'],
   ['o',2,'Efesios','Carta de Pablo que habla de la armadura de Dios.'],
   ['o',1,'Estrella','Astro que guió a unos magos hasta el niño Jesús.'],
   ['o',3,'Esponja','Objeto empapado en vinagre que fue ofrecido a Jesús cuando estaba en el madero.'],
@@ -44,7 +44,7 @@ E: [
 ],
 F: [
   ['p',1,'Faraón','Título de los reyes de Egipto; uno de ellos endureció su corazón ante las diez plagas.'],
-  ['p',2,'Felipe','Apóstol que le dijo a Jesús: "Señor, muéstranos al Padre, y nos basta".'],
+  ['p',2,'Felipe','Apóstol que le pidió a Jesús que les mostrara al Padre.'],
   ['p',3,'Félix','Gobernador romano que se espantó cuando Pablo le habló de la justicia y del juicio venidero.'],
   ['p',3,'Festo','Gobernador romano que sucedió a Félix; Pablo apeló a César ante él.'],
   ['p',3,'Filemón','Hombre de Colosas a quien Pablo pidió que perdonara a su esclavo fugitivo.'],
@@ -55,8 +55,8 @@ F: [
   ['l',3,'Fenicia','Región costera del Líbano actual, con las ciudades de Tiro y Sidón.'],
   ['l',2,'Filipos','Ciudad de Macedonia donde Pablo y Silas cantaron en la cárcel y se abrieron las puertas.'],
   ['o',1,'Fuego','Elemento con el que Dios habló a Moisés desde una zarza que no se consumía.'],
-  ['o',1,'Fe','Según Hebreos, "la certeza de lo que se espera, la convicción de lo que no se ve".'],
-  ['o',2,'Filipenses','Carta de Pablo escrita desde la cárcel que habla de gozo: "regocijaos en el Señor siempre".']
+  ['o',1,'Fe','Según Hebreos, es la expectativa segura de lo que se espera y la prueba evidente de lo que no se ve.'],
+  ['o',2,'Filipenses','Carta de Pablo escrita desde la cárcel que anima a alegrarse siempre en el Señor.'],
 ],
 G: [
   ['p',1,'Goliat','Gigante filisteo de Gat derrotado por un pastor con una honda y una piedra.'],
@@ -87,7 +87,7 @@ G: [
 H: [
   ['p',2,'Herodes','Rey de Judea que se alarmó cuando unos magos preguntaron por el nuevo rey de los judíos.'],
   ['p',3,'Herodías','Mujer que, por medio de su hija, pidió la cabeza de Juan el Bautista.'],
-  ['p',3,'Habacuc','Profeta que dijo: "el justo por su fe vivirá".'],
+  ['p',3,'Habacuc','Profeta que anunció que el justo vivirá por su fe.'],
   ['p',3,'Hiram','Rey de Tiro que envió cedros y artesanos a David y a Salomón.'],
   ['p',3,'Huldá','Profetisa de los tiempos de Josías, consultada sobre el libro de la ley hallado en el templo.'],
   ['p',3,'Hur','Hombre que, con Aarón, sostuvo los brazos de Moisés durante la batalla contra Amalec.'],
