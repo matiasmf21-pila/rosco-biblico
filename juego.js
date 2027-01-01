@@ -640,7 +640,7 @@
     });
     var esAt = !!articulo;
     Array.prototype.forEach.call(document.querySelectorAll('.solo-biblico'), function (f) { f.hidden = esAt; });
-    $('titulo').textContent = !esAt ? 'Rosco Bíblico' : (tipo === 'personaje' ? 'Rosco de ' + articulo.titulo : 'Rosco de La Atalaya');
+    $('titulo').textContent = !esAt ? 'Rosco Bíblico' : (tipo === 'personaje' ? 'Rosco · ' + articulo.titulo : 'Rosco de La Atalaya');
     var n = 0;
     ORDEN.forEach(function (L) { n += BANCO[L].length; });
     if (esAt) {

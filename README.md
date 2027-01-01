@@ -96,3 +96,10 @@ En "Qué querés jugar" la opción **Personaje** arma un rosco con preguntas sol
 
 - **Josías** (67 preguntas, 19 letras): armado con datos de la Biblia (2 Reyes 22-23, 2 Crónicas 34-35) y de publicaciones de JW en wol.jw.org (Perspicacia y otros artículos). Las pistas son paráfrasis propias.
 - Sin verificar: los datos se leyeron a través de resúmenes automáticos de las páginas, no del texto completo; conviene repasar las pistas antes de jugar. Las fechas (659-629 a. E.C.) salen de Perspicacia.
+
+### Más personajes (`preguntas/personajes2.js`)
+
+- **Apóstol Pablo** (60 preguntas), **Apóstol Pedro** (59), **Rey David** (55) y **Moisés** (55), con 18–20 letras cada uno.
+- Armados con el relato bíblico (TNM) y datos de wol.jw.org (Perspicacia, artículos de La Atalaya, Biblia de estudio). Pistas en paráfrasis propia.
+- Verificado en wol.jw.org: datos de familia y oficio, viajes, negaciones de Pedro, reinado de David (40 años: 7 y medio en Hebrón y 33 en Jerusalén), muerte de Moisés en el monte Nebo, etc.
+- Sin verificar con búsqueda puntual (salen del relato bíblico, de memoria): varios detalles menores y algunas grafías de la TNM (p. ej. Séfora, Gersón, Derbe, Sergio Paulo, Eutico, Lida, Rode, Mefibóset). Conviene repasarlas.
