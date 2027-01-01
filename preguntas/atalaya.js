@@ -4,6 +4,42 @@
    La letra del rosco es la inicial de la respuesta. Para sumar un artículo, agregá un objeto a la lista. */
 window.ATALAYA = [
   {
+    id: '2026-12-28',
+    mes: 'Diciembre 2026',
+    semana: '28 de diciembre a 3 de enero',
+    titulo: 'Examina las Escrituras todos los días',
+    e: [
+      ['Adoración', 1, 'Según el primer motivo del artículo, leer el texto del día es parte de lo que le damos a Jehová cada jornada.'],
+      ['Alarma', 2, 'Recurso que se sugiere para acordarse de leer a la hora fijada.'],
+      ['Berea', 2, 'Ciudad de Macedonia donde la gente examinaba las Escrituras a diario para comprobar lo que Pablo enseñaba.'],
+      ['Bereanos', 1, 'Quienes recibieron el mensaje con interés sincero y, gracias a su estudio diario, resistieron la oposición.'],
+      ['Betel', 2, 'Lugar donde hacen falta hermanos maduros para distintas responsabilidades, y donde algunas familias comentan el texto del día.'],
+      ['Calma', 2, 'Lo que un texto sobre confiar en Jehová dio a hermanos de Ucrania cuando estalló el conflicto armado.'],
+      ['Constancia', 2, 'Cualidad que ayuda a leer todos los días; fijar una hora ayuda a lograrla.'],
+      ['Daniel', 2, 'Siervo de Jehová que oraba a diario tres veces, ejemplo de adoración constante.'],
+      ['Distracciones', 3, 'Como el teléfono, conviene evitarlas mientras se lee, por ejemplo usando el folleto impreso.'],
+      ['Escrituras', 1, 'Lo que los bereanos examinaban cada día; también lo que da nombre al artículo.'],
+      ['Filipenses', 3, 'Carta donde Pablo pide que el amor abunde con conocimiento exacto; se cita al hablar de los hijos y el hábito.'],
+      ['Guerra', 2, 'Suceso en un país de Europa oriental tras el cual los hermanos agradecieron el texto del día.'],
+      ['Hábito', 1, 'Costumbre que los hijos probablemente conserven si los padres leen con ellos cada día.'],
+      ['Josué', 2, 'A él Jehová le mandó leer la Ley día y noche para tener valor y tener éxito.'],
+      ['Jesús', 1, 'Dijo que el hombre no vive solo de pan, sino de toda expresión que sale de la boca de Jehová.'],
+      ['Ley', 2, 'Conjunto de escritos que los reyes de Israel y Josué debían leer todos los días.'],
+      ['Macedonia', 2, 'Región de Grecia donde estaba Berea.'],
+      ['Meditar', 2, 'Pensar con calma en lo leído para recordarlo y aplicarlo.'],
+      ['Mateo', 3, 'Evangelio donde Jesús pide no angustiarse por el mañana y dice que el hombre no vive solo de pan.'],
+      ['Oración', 1, 'Se recomienda hacerla antes de leer para pedir la ayuda de Jehová.'],
+      ['Pablo', 1, 'Apóstol cuyo mensaje escucharon los bereanos con interés sincero.'],
+      ['Precursores', 3, 'Hermanos que dedican mucho tiempo a predicar; junto con misioneros y ancianos, se necesitan maduros en esa labor.'],
+      ['Resaltar', 3, 'Una idea para profundizar: marcar en la Biblia o en la publicación lo que más nos llama la atención.'],
+      ['Tesalónica', 3, 'Ciudad de donde llegaron judíos a Berea para alborotar a la gente contra Pablo.'],
+      ['Timoteo', 2, 'Joven a quien Pablo le dijo que meditara en esas cosas para que su progreso fuera evidente.'],
+      ['Texto diario', 1, 'Breve pasaje de la Biblia con comentario que se lee cada mañana; de él trata el artículo.'],
+      ['Ucrania', 2, 'País cuyos hermanos encontraron fuerzas en un versículo sobre confiar en Jehová al comenzar el conflicto.'],
+      ['Valentía', 2, 'Hace falta para ser fieles ante la presión y la persecución; Jehová se la pidió a Josué.']
+    ]
+  },
+  {
     id: '2027-01-04',
     mes: 'Enero 2027',
     semana: '4-10 de enero',
