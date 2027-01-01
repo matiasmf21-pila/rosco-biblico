@@ -105,3 +105,29 @@ En "Qué querés jugar" la opción **Personaje** arma un rosco con preguntas sol
 - Ampliación (`preguntas/personajes3.js`): ahora cada personaje tiene 75–84 preguntas y 16–19 letras con 4 o más preguntas, suficiente para 4 jugadores sin repetir. Para 5 o más jugadores puede haber repetidas en algunas letras.
 - Grafías verificadas en wol.jw.org: Ziporá, Guersom, Eliezer, Reuel/Jetró, Mefibóset, Zibá, Eutico, Derbe, Sergio Paulo, Elimas, Bar-Jesús, Rode, Tabita/Dorcas, Hobab.
 - Sin verificar con búsqueda puntual (salen del relato bíblico): Lida, Lo-Debar, Obed-edom, Husai, Guiló, Rabá, Bet-Peor y otros detalles menores. Conviene repasarlos.
+
+### Tanda nueva de personajes (`preguntas/personajes4.js` y `personajes5.js`)
+
+- **José (hijo de Jacob)**, **Daniel**, **Ester**, **Elías**, **Rey Salomón** y **Abrahán** (67–77 preguntas cada uno). Cada personaje tiene 11–17 letras con 4 o más preguntas: alcanza para 4 jugadores sin repetir en la mayoría de los casos, no siempre (Abrahán es el más justo).
+- Verificado en wol.jw.org (por resúmenes automáticos de búsqueda): nombres y significados (Zafenat-panéah, Hadassá, Asenat, Manasés), cronología general, relaciones familiares, el templo de Salomón, Macpelá y la compra del campo, Purim, la estatua de Dura, etc.
+- **Sin verificar puntualmente** (salen del relato bíblico o de mi conocimiento): varias pistas de la ampliación (`personajes5.js`), como Dotán, Bigtán y Teres, Jaquín y Boaz, Melquisedec, Guerar, Aspenaz, Meguilá. Repasalas antes de jugar.
+
+## Menú de juegos
+
+`index.html` es ahora el menú; el rosco pasó a `rosco.html`. Todos los juegos se pueden jugar en una sola pantalla y comparten el mismo selector de tema (todo el banco, por categoría, un personaje o un artículo de La Atalaya).
+
+| Juego | Archivo | Datos |
+|---|---|---|
+| Rosco | `rosco.html` | banco + personajes + Atalaya |
+| Trivia por equipos (2-4 equipos) | `trivia.html` | banco (los distractores salen de otras respuestas de la misma categoría) |
+| Crucigrama | `crucigrama.html` | respuestas de una palabra del banco, se genera en el momento |
+| Sopa de letras | `sopa.html` | respuestas de una palabra del banco |
+| Ahorcado | `ahorcado.html` | respuestas de una palabra del banco |
+| ¿Quién soy? | `quien.html` | `juegos/datos.js` → `quien` (23 personajes, 5 pistas) |
+| Verdadero o falso | `vf.html` | `juegos/datos.js` → `vf` (54 afirmaciones) |
+| Memoria | `memoria.html` | `juegos/datos.js` → `memoria` (7 temas de 8 parejas) |
+
+Notas:
+- Los juegos del banco usan las mismas pistas que el rosco. La trivia y el crucigrama dependen de que cada pista sea clara por sí sola; si alguna pista de una respuesta ambigua confunde, se corrige en `preguntas/`.
+- Los contenidos de `juegos/datos.js` están escritos a mano, en paráfrasis y con cita. **No se verificaron uno por uno en wol.jw.org**: repasá las pistas y las explicaciones antes de jugar.
+- Las cifras y citas de Verdadero o falso (edades, cantidades, versículos) conviene revisarlas en la TNM.
