@@ -101,7 +101,7 @@ C: [
   ['l',2,'Caldea','Región de Babilonia de donde salió Abrahán, desde la ciudad de Ur.','Ur de los caldeos'],
   ['l',3,'Cades','Oasis del desierto de Zin donde Israel acampó y donde murió Miriam.','Cades-barnea'],
   ['o',2,'Cordero','Animal que se sacrificaba en la Pascua; Juan el Bautista así llamó a Jesús.'],
-  ['o',1,'Cena','Comida de Jesús con sus discípulos la noche en que fue entregado, llamada "la última".','Última cena'],
+  ['o',1,'Cena','Comida que Jesús instituyó con sus apóstoles la noche en que fue entregado, para que se conmemorara su muerte; se llama "del Señor".','Cena del Señor'],
   ['o',2,'Cantares','Libro poético sobre el amor entre un amado y su amada, atribuido a Salomón.','Cantar de los cantares'],
   ['o',2,'Crónicas','Dos libros que repasan la historia de Israel desde Adán hasta el decreto de Ciro.'],
   ['o',2,'Corintios','Dos cartas de Pablo a una congregación griega con problemas de divisiones; incluyen el capítulo del amor.'],

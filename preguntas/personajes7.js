@@ -116,7 +116,7 @@
       ['Caja del dinero', 2, 'Lo que Judas Iscariote tenía a su cargo y de donde robaba.', 'Bolsa del dinero'],
       ['Dídimo', 3, 'Otro nombre griego de Tomás.'],
       ['Doce', 1, 'Cantidad de hombres escogidos por Jesús tras pasar la noche en oración.'],
-      ['Discípulo amado', 2, 'Forma en que se alude en su Evangelio al apóstol que se reclinó junto a Jesús en la última cena.'],
+      ['Discípulo amado', 2, 'Forma en que se alude en su Evangelio al apóstol que se reclinó junto a Jesús en la cena de Pascua.'],
       ['Éfeso', 3, 'Ciudad, o cercanías, desde donde se cree que Juan escribió su Evangelio.'],
       ['Espada', 2, 'Con qué hizo Herodes Agripa I ejecutar a Santiago.'],
       ['Felipe', 1, 'Apóstol de Betsaida que invitó a Natanael con las palabras: Ven y mira.'],
