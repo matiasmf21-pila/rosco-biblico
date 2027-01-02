@@ -37,7 +37,7 @@ Q: [
   ['l',3,'Kebar','Río de Babilonia junto al cual Ezequiel vio visiones de Dios.'],
   ['p',2,'Áquila','Judío del Ponto, fabricante de tiendas, esposo de Priscila y compañero de Pablo.'],
   ['l',3,'Quío','Isla del Egeo por donde pasó Pablo en su viaje de regreso a Jerusalén.','Quios'],
-  ['l',3,'Querit','Arroyo junto al cual Elías fue alimentado por cuervos.'],
+  ['l',3,'Querit','Arroyo junto al cual Elías fue alimentado por cuervos.','Kerit'],
   ['o',3,'Quinientos','Cantidad de hermanos a quienes, según Pablo, Jesús resucitado se apareció a la vez.'],
   ['p',3,'Joaquín','Rey de Judá llevado cautivo a Babilonia, a quien después un rey babilonio trató con bondad.'],
   ['p',3,'Eliaquim','Mayordomo de Ezequías a quien Isaías anunció que pondría sobre su hombro la llave de la casa de David.']

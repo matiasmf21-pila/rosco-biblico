@@ -225,7 +225,7 @@
       ['Omrí', 3, 'Rey que compró la montaña de Samaria y fue padre de Acab.'],
       ['Profetas', 2, 'Los 450 de Baal y los cien que escondió Obadías.'],
       ['Pan', 2, 'Lo que un ángel le dio bajo la retama.'],
-      ['Queret', 3, 'Torrente al este del Jordán donde se escondió (escrito también Querit).', 'Querit'],
+      ['Queret', 3, 'Torrente al este del Jordán donde se escondió.', 'Querit'],
       ['Quisón', 3, 'Torrente donde degollaron a los profetas de Baal.'],
       ['Retama', 3, 'Arbusto bajo el que deseó morir.'],
       ['Revelación', 3, 'Lo que recibió en un murmullo apacible y bajo.'],
