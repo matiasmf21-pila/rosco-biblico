@@ -147,3 +147,7 @@ Notas:
 ## Roscos del libro "Seamos valientes al andar con Dios" (enero 2027)
 - `preguntas/valientes.js`: tres roscos, uno por sección del libro (116, 109 y 91 preguntas, de la A a la Z salvo K, W, X, Y).
 - Del libro se comprobó en wol.jw.org el índice (54 capítulos y personajes) y, por búsqueda, el contenido de los capítulos 1 a 10. El resto de las preguntas se basa en los relatos bíblicos (TNM) de cada capítulo: conviene revisar las pistas.
+
+## Personajes del libro "Seamos valientes" (tanda 1)
+- `preguntas/personajes8.js`: Noé, Jacob, Sansón, Gedeón y Samuel. Son roscos más cortos (28-40 preguntas): cubren bien 2-3 jugadores; con más, el rosco descarta letras. Para 4+ jugadores rinden más los roscos por sección (`valientes.js`).
+- Basado en los relatos bíblicos (TNM); no se verificó cada dato en wol.jw.org, así que conviene revisar las pistas.
