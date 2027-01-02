@@ -110,7 +110,7 @@
     Array.prototype.forEach.call(document.querySelectorAll('#cats button'), function (b) {
       b.setAttribute('aria-pressed', cfg.cat[b.dataset.cat] ? 'true' : 'false');
     });
-    $('notaModo').textContent = NOTA_MODO[cfg.modo];
+    $('notaModo').textContent = NOTA_MODO[cfg.modo] + (cfg.n === 1 ? ' Jugando solo conviene la pantalla compartida.' : '');
     var box = $('nombres');
     box.textContent = '';
     for (var i = 0; i < cfg.n; i++) {
@@ -462,13 +462,14 @@
     var orden = g.jugadores.slice().sort(function (a, b) { return (b.ok - a.ok) || (a.bad - b.bad) || (a.used - b.used); });
     var a = orden[0], b = orden[1];
     var empate = b && a.ok === b.ok && a.bad === b.bad && Math.abs(a.used - b.used) < 1;
-    $('tituloFinal').textContent = empate ? 'Empate' : '¡Ganó ' + a.name + '!';
+    var solo = g.jugadores.length === 1;
+    $('tituloFinal').textContent = solo ? 'Tu resultado, ' + a.name : (empate ? 'Empate' : '¡Ganó ' + a.name + '!');
     $('subFinal').textContent = a.ok + ' de ' + N + ' aciertos';
 
     var podio = $('podio');
     podio.textContent = '';
     orden.forEach(function (p, i) {
-      var li = el('li', i === 0 && !empate ? 'primero' : '');
+      var li = el('li', i === 0 && !empate && !solo ? 'primero' : '');
       li.style.setProperty('--c', PALETA[g.jugadores.indexOf(p) % PALETA.length]);
       li.appendChild(el('span', 'pos', (i + 1) + 'º'));
       li.appendChild(el('span', 'quien', p.name));

@@ -56,13 +56,13 @@
   }
   function terminar() {
     var g = JW.esEmpate(jug);
-    JW.final({ titulo: g.length > 1 ? 'Empate' : '¡Ganó ' + g[0].nombre + '!', sub: '¿Quién soy?', jug: jug, onRevancha: function () { arrancar(cfg); } });
+    JW.final({ titulo: JW.tituloFinal(jug, g), sub: '¿Quién soy?', jug: jug, onRevancha: function () { arrancar(cfg); } });
   }
   JW.iniciar({
-    id: 'quien', titulo: '¿Quién soy?', sub: 'Una lee las pistas en voz alta; gana más quien adivina con menos pistas',
+    id: 'quien', titulo: '¿Quién soy?', sub: 'Una persona lee las pistas en voz alta (o juegás solo); suma más quien adivina con menos pistas',
     campos: [
       { tipo: 'seg', key: 'rondas', label: 'Personajes', def: 10, opciones: [[6, '6'], [10, '10'], [15, '15'], [99, 'Todos']] },
-      { tipo: 'jugadores', key: 'jug', label: 'Jugadores', nombre: 'Jugador', min: 2, max: 6, def: 3 }
+      { tipo: 'jugadores', key: 'jug', label: 'Jugadores', nombre: 'Jugador', min: 1, max: 6, def: 3 }
     ],
     alIniciar: arrancar
   });

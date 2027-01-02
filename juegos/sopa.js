@@ -135,7 +135,7 @@
   }
   function terminar() {
     var g = JW.esEmpate(jug);
-    JW.final({ titulo: g.length > 1 ? 'Empate' : '¡Ganó ' + g[0].nombre + '!', sub: 'Sopa de letras · ' + JW.fuente(cfg.fuente).titulo, jug: jug, onRevancha: function () { arrancar(cfg); } });
+    JW.final({ titulo: JW.tituloFinal(jug, g), sub: 'Sopa de letras · ' + JW.fuente(cfg.fuente).titulo, jug: jug, onRevancha: function () { arrancar(cfg); } });
   }
 
   JW.iniciar({

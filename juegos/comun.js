@@ -267,6 +267,11 @@
     sec.appendChild(acc);
     JW.ver('final');
   };
+  /* Título de la pantalla final: con un solo jugador no hay ganador, solo puntaje. */
+  JW.tituloFinal = function (jug, empates) {
+    if (jug.length === 1) return 'Sumaste ' + jug[0].pts + ' punto' + (jug[0].pts === 1 ? '' : 's');
+    return empates.length > 1 ? 'Empate' : '¡Ganó ' + empates[0].nombre + '!';
+  };
   JW.esEmpate = function (jug) {
     var max = Math.max.apply(null, jug.map(function (j) { return j.pts; }));
     return jug.filter(function (j) { return j.pts === max; });

@@ -151,7 +151,7 @@
     jug.forEach(function (j) { j.det = j.letras + ' letras · ' + j.palabras + ' palabras completas'; });
     var g = JW.esEmpate(jug);
     JW.final({
-      titulo: jug.length === 1 ? 'Sumaste ' + jug[0].pts + ' puntos' : (g.length > 1 ? 'Empate' : '¡Ganó ' + g[0].nombre + '!'),
+      titulo: JW.tituloFinal(jug, g),
       sub: 'Ahorcado · ' + JW.fuente(cfg.fuente).titulo,
       jug: jug,
       onRevancha: function () { var c = cfg; jug.forEach(function (j) { j.pts = 0; }); arrancar(c); }

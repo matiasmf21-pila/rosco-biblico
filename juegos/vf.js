@@ -45,7 +45,7 @@
   }
   function terminar() {
     var g = JW.esEmpate(jug);
-    JW.final({ titulo: g.length > 1 ? 'Empate' : '¡Ganó ' + g[0].nombre + '!', sub: 'Verdadero o falso', jug: jug, onRevancha: function () { arrancar(cfg); } });
+    JW.final({ titulo: JW.tituloFinal(jug, g), sub: 'Verdadero o falso', jug: jug, onRevancha: function () { arrancar(cfg); } });
   }
   JW.iniciar({
     id: 'vf', titulo: 'Verdadero o falso', sub: 'Afirmaciones con texto bíblico para comprobar',

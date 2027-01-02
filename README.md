@@ -1,6 +1,6 @@
 # Rosco Bíblico (modo presencial)
 
-Juego de rosco para jugar en una sola pantalla con amigos o familia, de 2 a 8 jugadores.
+Juego de rosco para jugar en una sola pantalla con amigos o familia, de 1 a 8 jugadores (también se puede jugar solo; en ese caso conviene la pantalla compartida).
 No hay que escribir respuestas: el jugador responde en voz alta y quien maneja la pantalla marca **Acertó**, **Falló** o **Pasapalabra**.
 
 Hay dos formas de jugar (se elige al empezar):

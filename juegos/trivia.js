@@ -109,7 +109,7 @@
     eq.forEach(function (e) { e.det = e.ok + ' aciertos · ' + e.mal + ' fallos'; });
     var g = JW.esEmpate(eq);
     JW.final({
-      titulo: g.length > 1 ? 'Empate' : '¡Ganó ' + g[0].nombre + '!',
+      titulo: JW.tituloFinal(eq, g),
       sub: 'Trivia · ' + JW.fuente(cfg.fuente).titulo,
       jug: eq,
       onRevancha: function () { arrancar(cfg); }
@@ -122,7 +122,7 @@
       { tipo: 'fuente', key: 'fuente', label: 'Tema' },
       { tipo: 'seg', key: 'preguntas', label: 'Preguntas', def: 15, num: true, opciones: [[10, '10'], [15, '15'], [20, '20'], [30, '30']] },
       { tipo: 'seg', key: 'tiempo', label: 'Tiempo por pregunta', def: 0, opciones: [[0, 'Sin límite'], [15, '15 s'], [30, '30 s'], [45, '45 s']] },
-      { tipo: 'jugadores', key: 'eq', label: 'Equipos', nombre: 'Equipo', min: 2, max: 4, def: 2 }
+      { tipo: 'jugadores', key: 'eq', label: 'Equipos o jugadores', nombre: 'Equipo', min: 1, max: 4, def: 2 }
     ],
     alIniciar: arrancar
   });
