@@ -143,3 +143,7 @@ Notas:
 - `preguntas/personajes7.js` (se carga antes de `limpieza.js`): Jesucristo (96 preguntas), Los doce apóstoles (56) y Ezequiel (62). Pistas en paráfrasis propia, respuestas concretas (nombres, lugares, objetos, cifras), sin palabras de relleno.
 - Base: Biblia (TNM) y publicaciones de JW en wol.jw.org (Perspicacia, notas de estudio, libros bíblicos). Lo investigado vino de resúmenes de búsqueda en wol.jw.org, no de la lectura completa de cada página: **conviene revisar las pistas**.
 - Corregida la grafía "Kebar" (antes "Quebar") en el banco, la sopa de letras y ¿Quién soy?.
+
+## Roscos del libro "Seamos valientes al andar con Dios" (enero 2027)
+- `preguntas/valientes.js`: tres roscos, uno por sección del libro (116, 109 y 91 preguntas, de la A a la Z salvo K, W, X, Y).
+- Del libro se comprobó en wol.jw.org el índice (54 capítulos y personajes) y, por búsqueda, el contenido de los capítulos 1 a 10. El resto de las preguntas se basa en los relatos bíblicos (TNM) de cada capítulo: conviene revisar las pistas.
