@@ -19,7 +19,7 @@ P: [
   ['o',1,'Pascua','Fiesta que recuerda la salida de Egipto, cuando el ángel pasó de largo las casas marcadas con sangre.'],
   ['o',1,'Proverbios','Libro de dichos de sabiduría atribuidos en su mayoría a Salomón.'],
   ['o',1,'Parábola','Historia corta con enseñanza espiritual, forma favorita de enseñar de Jesús.'],
-  ['o',2,'Paraíso','Lugar al que Jesús prometió llevar al malhechor que, ejecutado junto a él, le habló con fe.'],
+  ['o',2,'Paraíso','Lo que Jesús prometió al malhechor ejecutado junto a él, que le habló con fe, diciéndole que estaría con él en este lugar.'],
   ['o',1,'Pan','Alimento que Jesús multiplicó para cinco mil y que partió en la última cena.'],
   ['o',1,'Paloma','Ave que anunció a Noé que las aguas habían bajado y que descendió sobre Jesús en el Jordán.'],
   ['o',2,'Plaga','Cada uno de los diez castigos que cayeron sobre Egipto.','Plagas'],

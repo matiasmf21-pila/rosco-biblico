@@ -57,7 +57,7 @@ M: [
   ['l',3,'Magdala','Pueblo junto al mar de Galilea, de donde era una de las seguidoras de Jesús.'],
   ['o',1,'Mesías','Título hebreo que significa "ungido".'],
   ['o',1,'Maná','Alimento que cayó del cielo cada mañana durante los cuarenta años en el desierto.'],
-  ['o',2,'Malaquías','Último libro del Antiguo Testamento, que anuncia la venida de Elías antes del día del Señor.'],
+  ['o',2,'Malaquías','Último libro de las Escrituras Hebreas, que anuncia la venida de Elías antes del día del Señor.'],
   ['o',2,'Mandamiento','Orden de Dios; Jesús dijo que el mayor es amar a Dios y al prójimo.'],
   ['o',2,'Mirra','Resina aromática, uno de los dones de los magos, con la que también se ungió a Jesús para la sepultura.'],
   ['o',1,'Mostaza','Semilla pequeña, comparada con la fe y el reino, que crece hasta ser un árbol.']

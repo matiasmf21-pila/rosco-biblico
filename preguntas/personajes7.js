@@ -76,7 +76,7 @@
       ['Primogénito', 3, 'Calidad de hijo que tenía María respecto a Jesús, pues luego tuvo otros hijos.'],
       ['Quirinio', 3, 'Gobernador de Siria bajo cuyo mandato se hizo el empadronamiento cuando nació.'],
       ['Quinientos', 3, 'Número aproximado de hermanos que lo vieron a la vez tras su resurrección, según Pablo.'],
-      ['Rescate', 1, 'Lo que dijo que había venido a dar, su alma, en lugar de muchos.'],
+      ['Rescate', 1, 'Lo que dijo que había venido a dar, su vida, en lugar de muchos.'],
       ['Resurrección', 1, 'Hecho del domingo 16 de Nisán que comprobaron testigos oculares.'],
       ['Rabí', 3, 'Título de respeto, equivalente a Maestro, con el que lo llamaban sus discípulos.'],
       ['Sermón del Monte', 1, 'Discurso en que enseñó cómo orar y habló de las bienaventuranzas.'],

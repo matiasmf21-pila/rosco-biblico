@@ -79,7 +79,7 @@ window.DATOS = {
     { s: 'Jesús alimentó a 5.000 hombres con cinco panes y dos peces.', v: true, e: 'Mateo 14:17-21.' },
     { s: 'Judas Iscariote recibió treinta monedas de oro por entregar a Jesús.', v: false, e: 'Fueron treinta monedas de plata (Mateo 26:15).' },
     { s: 'Pilato se lavó las manos delante de la multitud.', v: true, e: 'Mateo 27:24.' },
-    { s: 'Jesús fue crucificado en un lugar llamado Gólgota.', v: true, e: 'Mateo 27:33.' },
+    { s: 'Jesús fue ejecutado en un lugar llamado Gólgota.', v: true, e: 'Mateo 27:33.' },
     { s: 'Tomás estaba con los demás la primera vez que Jesús se apareció a los discípulos reunidos.', v: false, e: 'No estaba (Juan 20:24).' },
     { s: 'Ananías y Safira murieron por mentir sobre una donación.', v: true, e: 'Hechos 5:1-10.' },
     { s: 'Saulo recobró la vista en el camino a Damasco.', v: false, e: 'Quedó ciego en el camino y recobró la vista cuando Ananías lo visitó (Hechos 9:17-18).' },

@@ -31,7 +31,7 @@ E: [
   ['l',2,'Etiopía','País de África cuyo tesorero fue bautizado por Felipe en el camino de Jerusalén a Gaza.'],
   ['l',2,'Éufrates','Gran río de Mesopotamia, uno de los cuatro que salían del Edén.'],
   ['l',3,'Ebal','Monte frente al Guerizim desde el cual se pronunciaron las maldiciones de la ley.'],
-  ['l',3,'Endor','Lugar donde Saúl consultó a una adivina antes de su última batalla.'],
+  ['l',3,'Endor','Lugar donde Saúl consultó a una médium espiritista antes de su última batalla.'],
   ['l',3,'Elim','Oasis del desierto con doce fuentes de agua y setenta palmeras.'],
   ['o',1,'Evangelio','Palabra que significa "buena noticia"; nombre de cuatro libros sobre la vida de Jesús.'],
   ['o',2,'Eclesiastés','Libro de sabiduría atribuido a Salomón que insiste en que todo lo humano es vanidad.'],
@@ -103,6 +103,6 @@ H: [
   ['o',1,'Hijo pródigo','Joven de una parábola que pidió su herencia, la malgastó y volvió a casa.','Pródigo'],
   ['o',2,'Higuera','Árbol de cuyas hojas se cubrieron Adán y Eva, y que Jesús maldijo por no tener fruto.'],
   ['o',3,'Hisopo','Planta con la que se aplicó la sangre del cordero en los dinteles de las casas hebreas.'],
-  ['o',3,'Hades','Lugar de los muertos mencionado en el Nuevo Testamento.']
+  ['o',3,'Hades','Palabra griega que designa la tumba común de la humanidad, mencionada en las Escrituras Griegas Cristianas.']
 ]
 });
