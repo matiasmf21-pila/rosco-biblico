@@ -152,3 +152,6 @@ Notas:
 - `preguntas/personajes8.js`: Noé, Jacob, Sansón, Gedeón y Samuel. Son roscos más cortos (28-40 preguntas): cubren bien 2-3 jugadores; con más, el rosco descarta letras. Para 4+ jugadores rinden más los roscos por sección (`valientes.js`).
 - Basado en los relatos bíblicos (TNM); no se verificó cada dato en wol.jw.org, así que conviene revisar las pistas.
 - `preguntas/personajes9.js`: Rut y Noemí, y María y José. Investigado en wol.jw.org (Perspicacia, Rut, artículos de La Atalaya sobre María y José); también conviene revisar las pistas. Se corrigió la grafía a Boaz y Orpá, como en la TNM.
+
+## Personajes (tanda 3) — `preguntas/personajes10.js`
+Roscos agrupados: Débora, Barac y Jael; Rahab, Caleb y Josué; Ezequías y Manasés; Jonatán, Abigaíl y Natán (32-35 preguntas c/u, aptos para 2-3 jugadores). Investigados con búsquedas en wol.jw.org (Perspicacia, libros bíblicos, artículos) y la Biblia TNM; pistas en paráfrasis propia.
