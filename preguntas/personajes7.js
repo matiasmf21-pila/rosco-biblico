@@ -131,7 +131,7 @@
       ['Hechos', 2, 'Libro bíblico que relata la elección de un sustituto de Judas.'],
       ['Iscariote', 1, 'Sobrenombre del apóstol que traicionó a Jesús.'],
       ['Juan', 1, 'Hermano de Santiago, escritor de un Evangelio, tres cartas y Revelación.'],
-      ['Jonás', 3, 'Nombre del padre de Pedro y Andrés, según el Evangelio de Juan.'],
+      ['Jonás', 3, 'Nombre con el que Jesús llamó al padre de Pedro, al decirle Simón hijo de este hombre.'],
       ['Ladrón', 2, 'Lo que reveló Juan que era Judas en cuanto al dinero que cuidaba.'],
       ['Leví', 2, 'Otro nombre con el que se conoce a Mateo.'],
       ['Mateo', 1, 'Apóstol que escribió un Evangelio y se caracterizó por mencionar cifras y dinero.'],
