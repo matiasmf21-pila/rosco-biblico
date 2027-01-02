@@ -98,7 +98,7 @@ O: [
   ['p',3,'Obed','Hijo de Rut y Boaz, abuelo de David.'],
   ['p',3,'Og','Rey gigante de Basán, con una cama de hierro de nueve codos.'],
   ['p',3,'Omri','Rey de Israel que fundó la ciudad de Samaria.'],
-  ['p',3,'Orfa','Nuera de Noemí que besó a su suegra y regresó a su pueblo, a diferencia de Rut.'],
+  ['p',3,'Orpá','Nuera de Noemí que besó a su suegra y regresó a su pueblo, a diferencia de Rut.'],
   ['p',3,'Ocozías','Rey de Israel que cayó por una ventana y mandó consultar a un dios de Ecrón.'],
   ['p',3,'Onán','Hijo de Judá que murió por no cumplir su deber con la viuda de su hermano.'],
   ['l',3,'Ofir','Tierra famosa por su oro, de donde las naves de Salomón traían riquezas.'],

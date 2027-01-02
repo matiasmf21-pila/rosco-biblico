@@ -151,3 +151,4 @@ Notas:
 ## Personajes del libro "Seamos valientes" (tanda 1)
 - `preguntas/personajes8.js`: Noé, Jacob, Sansón, Gedeón y Samuel. Son roscos más cortos (28-40 preguntas): cubren bien 2-3 jugadores; con más, el rosco descarta letras. Para 4+ jugadores rinden más los roscos por sección (`valientes.js`).
 - Basado en los relatos bíblicos (TNM); no se verificó cada dato en wol.jw.org, así que conviene revisar las pistas.
+- `preguntas/personajes9.js`: Rut y Noemí, y María y José. Investigado en wol.jw.org (Perspicacia, Rut, artículos de La Atalaya sobre María y José); también conviene revisar las pistas. Se corrigió la grafía a Boaz y Orpá, como en la TNM.
