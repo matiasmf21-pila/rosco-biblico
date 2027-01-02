@@ -237,7 +237,7 @@
     { id: 'p-valientes-3', mes: 'Libro Seamos valientes', semana: 'Sección 3 · caps. 41-54', titulo: 'Seamos valientes (3): Mesías y primer siglo', e: [
       ['Abías', 3, 'División sacerdotal a la que pertenecía Zacarías.'],
       ['Aarón', 3, 'Antepasado de Elisabet, descendiente de sacerdotes.'],
-      ['Ananías', 2, 'Discípulo de Damasco que recibió la orden de visitar a Saulo en la calle Derecha.'],
+      ['Ananías', 2, 'Discípulo de Damasco que recibió la orden de visitar a Saulo en la calle llamada Recta.'],
       ['Antioquía', 3, 'Ciudad donde Pablo corrigió a Pedro públicamente.'],
       ['Ana', 3, 'Profetisa anciana, hija de Fanuel, que habló del niño a cuantos esperaban la liberación de Jerusalén.'],
       ['Arquelao', 3, 'Hijo de Herodes que gobernaba Judea cuando José regresó de Egipto y decidió ir a Nazaret.'],
