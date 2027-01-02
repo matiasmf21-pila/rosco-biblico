@@ -126,7 +126,7 @@
     { id: 'p-valientes-2', mes: 'Libro Seamos valientes', semana: 'Sección 2 · caps. 22-40', titulo: 'Seamos valientes (2): reyes y reconstrucción', e: [
       ['Abigaíl', 1, 'Esposa de Nabal que salió al encuentro de David con provisiones antes de que se vengara.'],
       ['Acab', 2, 'Rey de Israel casado con Jezabel, en cuyo tiempo profetizó Elías.'],
-      ['Aquis', 3, 'Rey filisteo de Gat ante quien David fingió locura y que luego le dio Siclag.'],
+      ['Aquis', 3, 'Rey filisteo de Gat ante quien David fingió locura y que luego le dio Siclag.', 'Akís'],
       ['Adulam', 3, 'Cueva donde se refugió David con unos cuatrocientos hombres.'],
       ['Abisai', 3, 'Sobrino de David que quiso atravesar a Saúl dormido con su lanza.'],
       ['Hamán', 1, 'Agaguita, alto funcionario de Asuero, que tramó exterminar a los judíos.', 'Amán'],
